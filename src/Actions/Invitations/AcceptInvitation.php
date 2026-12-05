@@ -110,22 +110,25 @@ final readonly class AcceptInvitation
 
         $invitation->refresh();
 
-        event(new AccountRegistered($guard, $account, LoginMethod::Invitation));
-        event(new InvitationAccepted($guard, $invitation, $account));
+        // Committed: a failing listener, mail or activity row is reported, not answered.
+        rescue(function () use ($guard, $config, $account, $data, $email, $invitation, $verified): void {
+            event(new AccountRegistered($guard, $account, LoginMethod::Invitation));
+            event(new InvitationAccepted($guard, $invitation, $account));
 
-        $this->recordActivity->execute(new LoginActivityData(
-            guard: $guard,
-            type: ActivityType::InvitationAccepted,
-            outcome: ActivityOutcome::Succeeded,
-            context: $data->context,
-            method: LoginMethod::Invitation->value,
-            account: $account,
-            identifier: $email,
-        ));
+            $this->recordActivity->execute(new LoginActivityData(
+                guard: $guard,
+                type: ActivityType::InvitationAccepted,
+                outcome: ActivityOutcome::Succeeded,
+                context: $data->context,
+                method: LoginMethod::Invitation->value,
+                account: $account,
+                identifier: $email,
+            ));
 
-        if (! $verified && $config->verificationMode() !== EmailVerificationMode::Off) {
-            $this->sendVerification->execute($guard, $account, $data->context);
-        }
+            if (! $verified && $config->verificationMode() !== EmailVerificationMode::Off) {
+                $this->sendVerification->execute($guard, $account, $data->context);
+            }
+        });
 
         if (! $verified && $config->verificationMode() === EmailVerificationMode::RequiredForLogin) {
             return new RegistrationResult(RegistrationStatus::VerificationRequired);

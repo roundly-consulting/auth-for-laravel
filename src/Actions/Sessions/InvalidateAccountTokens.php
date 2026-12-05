@@ -119,7 +119,8 @@ final readonly class InvalidateAccountTokens
 
         $applied = $kept !== null ? InvalidationScope::Others : InvalidationScope::All;
 
-        event(new AccountTokensInvalidated($guard->name(), $account, $reason, $applied, $revoked));
+        // Committed: a failing listener is reported, not answered.
+        rescue(static fn () => event(new AccountTokensInvalidated($guard->name(), $account, $reason, $applied, $revoked)));
 
         return new InvalidationResult($applied, $revoked, $tokens);
     }

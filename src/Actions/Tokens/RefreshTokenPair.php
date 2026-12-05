@@ -139,7 +139,8 @@ final readonly class RefreshTokenPair
             $this->revoker->revoke($previous);
         }
 
-        event(new TokensRefreshed($guard, $owner, $redeemed->familyId, $access->jti));
+        // Rotated: a failing listener is reported, not answered (the old refresh token is spent).
+        rescue(static fn () => event(new TokensRefreshed($guard, $owner, $redeemed->familyId, $access->jti)));
 
         return new TokenPair(
             accessToken: $access->token,

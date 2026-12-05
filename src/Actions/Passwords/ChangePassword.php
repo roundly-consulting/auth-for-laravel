@@ -77,8 +77,11 @@ final readonly class ChangePassword
 
         $tokens = $this->invalidate->execute($config, $account, InvalidationReason::PasswordChanged, $data->current, $data->context)->tokens;
 
-        event(new PasswordChanged($guard, $account));
-        $this->notifications->send($config, NotificationType::PasswordChanged, $account, new NotificationData($guard));
+        // Committed: a failing listener, mail or activity row is reported, not answered.
+        rescue(function () use ($guard, $config, $account): void {
+            event(new PasswordChanged($guard, $account));
+            $this->notifications->send($config, NotificationType::PasswordChanged, $account, new NotificationData($guard));
+        });
 
         return $tokens;
     }

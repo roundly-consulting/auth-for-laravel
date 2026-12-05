@@ -45,7 +45,10 @@ final readonly class SetPassword
 
         $this->invalidate->execute($config, $account, $reason, null, new SessionContext);
 
-        event(new PasswordChanged($guard, $account, $actor));
-        $this->notifications->send($config, NotificationType::PasswordChanged, $account, $data);
+        // Committed: a failing listener or mail is reported, not answered.
+        rescue(function () use ($guard, $config, $account, $actor, $data): void {
+            event(new PasswordChanged($guard, $account, $actor));
+            $this->notifications->send($config, NotificationType::PasswordChanged, $account, $data);
+        });
     }
 }

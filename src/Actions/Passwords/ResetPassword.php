@@ -105,16 +105,19 @@ final readonly class ResetPassword
 
         $this->invalidate->execute($config, $account, InvalidationReason::PasswordReset, null, $data->context);
 
-        event(new PasswordReset($guard, $account));
-        $this->notifications->send($config, NotificationType::PasswordChanged, $account, new NotificationData($guard));
+        // Committed: a failing listener, mail or activity row is reported, not answered.
+        rescue(function () use ($guard, $config, $account, $data): void {
+            event(new PasswordReset($guard, $account));
+            $this->notifications->send($config, NotificationType::PasswordChanged, $account, new NotificationData($guard));
 
-        $this->recordActivity->execute(new LoginActivityData(
-            guard: $guard,
-            type: ActivityType::PasswordReset,
-            outcome: ActivityOutcome::Succeeded,
-            context: $data->context,
-            account: $account,
-        ));
+            $this->recordActivity->execute(new LoginActivityData(
+                guard: $guard,
+                type: ActivityType::PasswordReset,
+                outcome: ActivityOutcome::Succeeded,
+                context: $data->context,
+                account: $account,
+            ));
+        });
 
         if (! $config->loginAfterPasswordReset()) {
             return null;

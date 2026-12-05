@@ -6,6 +6,17 @@ All notable changes to `auth-for-laravel` are documented in this file. The forma
 
 ## Unreleased
 
+### Fixed
+
+- A password login counts against the found account's own `login_account` bucket too, so every identifier
+  that finds the account (another identifier column, an accent variant an accent-insensitive collation
+  matches) shares one limit.
+- A stored hash of another cost (or an imported `$2a$`) is checked against the dummy hash as well, so it never
+  answers faster than an unknown account.
+- Once the session, the rotated or spent token or the new account is committed, a failing listener, mail or
+  activity write is reported instead of answered: login, refresh, password reset and change, registration and
+  invitation acceptance return their result, and a retry no longer meets a spent token.
+
 ## 2.4.0 - 2026-11-24
 
 Four opt-in invitation options. With the defaults nothing changes.

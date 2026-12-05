@@ -98,21 +98,24 @@ final readonly class RegisterAccount
             return $this->existing($config, $email, $data, $accounts->findByEmail($email, withTrashed: true), hashed: true);
         }
 
-        event(new AccountRegistered($guard, $account, LoginMethod::Registration));
+        // Committed: a failing listener, mail or activity row is reported, not answered.
+        rescue(function () use ($guard, $config, $account, $data, $email): void {
+            event(new AccountRegistered($guard, $account, LoginMethod::Registration));
 
-        $this->recordActivity->execute(new LoginActivityData(
-            guard: $guard,
-            type: ActivityType::Registration,
-            outcome: ActivityOutcome::Succeeded,
-            context: $data->context,
-            method: LoginMethod::Registration->value,
-            account: $account,
-            identifier: $email,
-        ));
+            $this->recordActivity->execute(new LoginActivityData(
+                guard: $guard,
+                type: ActivityType::Registration,
+                outcome: ActivityOutcome::Succeeded,
+                context: $data->context,
+                method: LoginMethod::Registration->value,
+                account: $account,
+                identifier: $email,
+            ));
 
-        if ($config->verificationMode() !== EmailVerificationMode::Off) {
-            $this->sendVerification->execute($guard, $account, $data->context);
-        }
+            if ($config->verificationMode() !== EmailVerificationMode::Off) {
+                $this->sendVerification->execute($guard, $account, $data->context);
+            }
+        });
 
         if ($this->enumerationSafe($config)) {
             return new RegistrationResult($this->safeStatus($config));
