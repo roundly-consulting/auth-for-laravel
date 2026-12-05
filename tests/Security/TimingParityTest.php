@@ -67,3 +67,12 @@ it('hashes a password for a taken address exactly like for a free one when regis
     'no login after registration' => [['registration.login_after' => false]],
     'uniform response, tokens otherwise issued' => [['registration.uniform_response' => true]],
 ]);
+
+it('checks the dummy too for a hash of another cost, so a legacy hash answers no faster', function (): void {
+    $legacy = password_hash('correct-horse-battery', PASSWORD_BCRYPT, ['cost' => (int) config('hashing.bcrypt.rounds') + 1]);
+    $user = User::factory()->create(['password' => $legacy]);
+    $hasher = countingHasher();
+
+    expect(fn () => Authentication::guard('users')->attempt(new PasswordCredentials($user->email, 'guess'), sessionContext()))->toThrow(InvalidCredentials::class)
+        ->and($hasher->checked)->toBe([$legacy, DummyPasswordHash::get()]);
+});
