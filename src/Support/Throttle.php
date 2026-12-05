@@ -6,6 +6,7 @@ namespace RoundlyConsulting\Auth\Support;
 
 use Illuminate\Cache\RateLimiter;
 use RoundlyConsulting\Auth\Actions\Activity\RecordLoginActivity;
+use RoundlyConsulting\Auth\Contracts\Account;
 use RoundlyConsulting\Auth\DataTransferObjects\LoginActivityData;
 use RoundlyConsulting\Auth\DataTransferObjects\SessionContext;
 use RoundlyConsulting\Auth\Enums\ActivityOutcome;
@@ -50,10 +51,58 @@ final readonly class Throttle
         SessionContext $context,
         ?ActivityType $recordAs = null,
     ): void {
-        $taken = [];
+        $keys = [];
 
         foreach ($kinds as $kind) {
-            $key = $this->keys->for($guard, $kind, $identifier, $context->ipAddress);
+            $keys[] = [$kind, $this->keys->for($guard, $kind, $identifier, $context->ipAddress)];
+        }
+
+        $this->take($guard, $keys, $identifier, $context, $recordAs);
+    }
+
+    /**
+     * Take one attempt from the resolved account's own `login_account` bucket (see
+     * {@see ThrottleKey::forAccount()}), refused like {@see self::attempt()}.
+     *
+     * @throws TooManyAttempts
+     */
+    public function attemptAccount(
+        GuardConfig $guard,
+        Account $account,
+        #[SensitiveParameter] ?string $identifier,
+        SessionContext $context,
+        ?ActivityType $recordAs = null,
+    ): void {
+        $this->take($guard, [[ThrottleKind::LoginAccount, $this->keys->forAccount($guard, $account)]], $identifier, $context, $recordAs);
+    }
+
+    /**
+     * Give back the attempt {@see self::attemptAccount()} took.
+     */
+    public function releaseAccount(GuardConfig $guard, Account $account): void
+    {
+        $key = $this->keys->forAccount($guard, $account);
+
+        if ($this->limiter->attempts($key) > 0) {
+            $this->limiter->decrement($key, $guard->throttle(ThrottleKind::LoginAccount)->decaySeconds);
+        }
+    }
+
+    /**
+     * @param  list<array{ThrottleKind, string}>  $keys
+     *
+     * @throws TooManyAttempts
+     */
+    private function take(
+        GuardConfig $guard,
+        array $keys,
+        #[SensitiveParameter] ?string $identifier,
+        SessionContext $context,
+        ?ActivityType $recordAs,
+    ): void {
+        $taken = [];
+
+        foreach ($keys as [$kind, $key]) {
             $limit = $guard->throttle($kind);
             $taken[$key] = $limit->decaySeconds;
 

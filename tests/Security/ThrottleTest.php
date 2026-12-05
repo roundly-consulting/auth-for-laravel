@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 use Illuminate\Cache\RateLimiter;
 use Illuminate\Hashing\HashManager;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Notification;
@@ -253,3 +254,22 @@ it('leaves the lockout counter alone when a correct password is refused uniforml
     expect(fn () => tryPassword($user, 'correct-horse-battery'))->toThrow(InvalidCredentials::class)
         ->and($user->fresh()?->getAttribute('failed_login_count'))->toBe(3);
 })->with(['deny', 'require_second_factor']);
+
+it('counts every identifier that finds an account against its one login_account bucket', function (): void {
+    $this->configureGuard('users', [
+        'identifier.columns' => ['email', 'name'],
+        'throttle.login_account.max' => 1,
+        'throttle.login.max' => 100,
+        'throttle.login_ip.max' => 100,
+    ]);
+    $user = User::factory()->create(['email' => 'ada@example.com', 'name' => 'ada']);
+
+    failLogin('ada@example.com');
+
+    expect(fn () => Authentication::guard('users')->attempt(new PasswordCredentials('ada', 'correct-horse-battery'), sessionContext()))->toThrow(TooManyAttempts::class);
+
+    Cache::flush();
+
+    expect(Authentication::guard('users')->attempt(new PasswordCredentials('ada', 'correct-horse-battery'), sessionContext())->isAuthenticated())->toBeTrue()
+        ->and(Authentication::guard('users')->attempt(new PasswordCredentials('ada@example.com', 'correct-horse-battery'), sessionContext())->isAuthenticated())->toBeTrue();
+});

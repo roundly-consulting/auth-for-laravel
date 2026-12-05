@@ -20,6 +20,7 @@ use RoundlyConsulting\Auth\Events\LoginFailed;
 use RoundlyConsulting\Auth\Exceptions\AuthException;
 use RoundlyConsulting\Auth\Exceptions\InvalidCredentials;
 use RoundlyConsulting\Auth\Exceptions\LoginMethodDisabled;
+use RoundlyConsulting\Auth\Exceptions\TooManyAttempts;
 use RoundlyConsulting\Auth\Guards\AccountRepository;
 use RoundlyConsulting\Auth\Guards\GuardRegistry;
 use RoundlyConsulting\Auth\Support\AccountModels;
@@ -67,6 +68,17 @@ final readonly class AttemptPasswordLogin
 
         $account = (new AccountRepository($config))->findForLogin($credentials->identifier);
 
+        if ($account !== null) {
+            // The account's own bucket too: every identifier that finds it counts against one limit.
+            try {
+                $this->throttle->attemptAccount($config, $account, $credentials->identifier, $context, ActivityType::PasswordLogin);
+            } catch (TooManyAttempts $e) {
+                $this->throttle->release($config, $kinds, $credentials->identifier, $context->ipAddress);
+
+                throw $e;
+            }
+        }
+
         if ($account !== null && $account->isLocked()) {
             // Same cost, answer and throttle accounting as a wrong password: a lock is neither
             // a way around the buckets nor an account-exists oracle. Its owner was mailed.
@@ -104,12 +116,14 @@ final readonly class AttemptPasswordLogin
         } catch (AuthException $e) {
             // Any other refusal already tells a correct password apart: not a guess.
             $this->throttle->release($config, $kinds, $credentials->identifier, $context->ipAddress);
+            $this->throttle->releaseAccount($config, $account);
 
             throw $e;
         }
 
         // Successes are not counted.
         $this->throttle->release($config, $kinds, $credentials->identifier, $context->ipAddress);
+        $this->throttle->releaseAccount($config, $account);
 
         return $result;
     }

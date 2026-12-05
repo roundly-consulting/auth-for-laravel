@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace RoundlyConsulting\Auth\Support;
 
+use RoundlyConsulting\Auth\Contracts\Account;
 use RoundlyConsulting\Auth\Enums\ThrottleKind;
 use RoundlyConsulting\Auth\Guards\AccountRepository;
 use RoundlyConsulting\Auth\Guards\GuardConfig;
@@ -29,6 +30,18 @@ final readonly class ThrottleKey
         };
 
         return "authentication:{$guard->name()}:{$kind->value}:{$discriminator}";
+    }
+
+    /**
+     * The `login_account` bucket of a resolved account: every identifier that finds it (another
+     * identifier column, an accent variant an accent-insensitive collation matches) shares it.
+     */
+    public function forAccount(GuardConfig $guard, Account $account): string
+    {
+        $model = AccountModels::of($account);
+        $id = $this->hasher->identifier($guard->name(), '#'.$model->getMorphClass().':'.$model->getKey());
+
+        return "authentication:{$guard->name()}:".ThrottleKind::LoginAccount->value.":#{$id}";
     }
 
     /**
