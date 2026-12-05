@@ -165,6 +165,10 @@ it('manages passkeys over http', function (): void {
     $this->getJson('/users/auth/passkeys', bearer($pair))->assertOk()->assertJsonCount(1, 'data');
     $this->patchJson("/users/auth/passkeys/{$id}", ['name' => 'Work phone'], bearer($pair))->assertOk()->assertJsonPath('data.name', 'Work phone');
     $this->patchJson('/users/auth/passkeys/abc', ['name' => 'x'], bearer($pair))->assertNotFound();
+    // Only the canonical spelling names the passkey: "05" is not passkey 5.
+    foreach (["0{$id}", "+{$id}", "%20{$id}"] as $alias) {
+        $this->patchJson("/users/auth/passkeys/{$alias}", ['name' => 'x'], bearer($pair))->assertNotFound();
+    }
     $this->deleteJson('/users/auth/passkeys/999999', [], bearer($pair))->assertNotFound();
     $this->deleteJson('/users/auth/passkeys/abc', [], bearer($pair))->assertNotFound();
 

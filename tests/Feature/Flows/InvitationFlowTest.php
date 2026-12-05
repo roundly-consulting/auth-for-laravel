@@ -211,6 +211,10 @@ it('manages invitations over http behind the gate', function (): void {
     $this->getJson('/users/auth/invitations?status=pending', bearer($pair))->assertOk()->assertJsonCount(1, 'data');
     $this->travel(2)->minutes();
     $this->postJson("/users/auth/invitations/{$id}/resend", [], bearer($pair))->assertOk()->assertJsonStructure(['status', 'url']);
+    // Only the canonical spelling names the invitation: "05" is not invitation 5.
+    foreach (["0{$id}", "+{$id}", "%20{$id}"] as $alias) {
+        $this->postJson("/users/auth/invitations/{$alias}/resend", [], bearer($pair))->assertNotFound();
+    }
     $this->deleteJson("/users/auth/invitations/{$id}", [], bearer($pair))->assertNoContent();
     $this->deleteJson('/users/auth/invitations/999', [], bearer($pair))->assertNotFound();
     $this->deleteJson('/users/auth/invitations/abc', [], bearer($pair))->assertNotFound();

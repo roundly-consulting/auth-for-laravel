@@ -8,6 +8,9 @@ All notable changes to `auth-for-laravel` are documented in this file. The forma
 
 ### Fixed
 
+- Invitation and passkey route ids are read only in their canonical spelling: `05`, `+5` and ` 5` are a
+  404 instead of naming invitation or passkey 5.
+
 - A password login counts against the found account's own `login_account` bucket too, so every identifier
   that finds the account (another identifier column, an accent variant an accent-insensitive collation
   matches) shares one limit.
