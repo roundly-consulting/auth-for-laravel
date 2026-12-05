@@ -1,0 +1,2766 @@
+{
+    "en": {
+        "magic_link": {
+            "plain": {
+                "subject": "Your sign-in link for Contract App",
+                "intro": [
+                    "Use the button below to sign in to Contract App.",
+                    "If you did not request this, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Your sign-in link for Contract App",
+                "intro": [
+                    "Use the button below to sign in to Contract App."
+                ],
+                "action": {
+                    "text": "Sign in",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If you did not request this, you can ignore this email."
+                ]
+            },
+            "code": {
+                "subject": "Your sign-in link for Contract App",
+                "intro": [
+                    "Use the button below to sign in to Contract App.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If you did not request this, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Your sign-in link for Contract App",
+                "intro": [
+                    "Use the button below to sign in to Contract App.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Sign in",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If you did not request this, you can ignore this email."
+                ]
+            },
+            "actor": {
+                "subject": "Your sign-in link for Contract App",
+                "intro": [
+                    "Use the button below to sign in to Contract App.",
+                    "If you did not request this, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Your sign-in link for Contract App",
+                "intro": [
+                    "Use the button below to sign in to Contract App.",
+                    "If you did not request this, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "email_otp": {
+            "plain": {
+                "subject": "Your sign-in code for Contract App",
+                "intro": [
+                    "Use this code to continue signing in to Contract App.",
+                    "If you did not request this, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Your sign-in code for Contract App",
+                "intro": [
+                    "Use this code to continue signing in to Contract App."
+                ],
+                "action": {
+                    "text": "Continue",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If you did not request this, you can ignore this email."
+                ]
+            },
+            "code": {
+                "subject": "Your sign-in code for Contract App",
+                "intro": [
+                    "Use this code to continue signing in to Contract App.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If you did not request this, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Your sign-in code for Contract App",
+                "intro": [
+                    "Use this code to continue signing in to Contract App.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Continue",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If you did not request this, you can ignore this email."
+                ]
+            },
+            "actor": {
+                "subject": "Your sign-in code for Contract App",
+                "intro": [
+                    "Use this code to continue signing in to Contract App.",
+                    "If you did not request this, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Your sign-in code for Contract App",
+                "intro": [
+                    "Use this code to continue signing in to Contract App.",
+                    "If you did not request this, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "verify_email": {
+            "plain": {
+                "subject": "Verify your email address",
+                "intro": [
+                    "Please confirm that this is your email address.",
+                    "If you did not create an account, no further action is required."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Verify your email address",
+                "intro": [
+                    "Please confirm that this is your email address."
+                ],
+                "action": {
+                    "text": "Verify email address",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If you did not create an account, no further action is required."
+                ]
+            },
+            "code": {
+                "subject": "Verify your email address",
+                "intro": [
+                    "Please confirm that this is your email address.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If you did not create an account, no further action is required."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Verify your email address",
+                "intro": [
+                    "Please confirm that this is your email address.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Verify email address",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If you did not create an account, no further action is required."
+                ]
+            },
+            "actor": {
+                "subject": "Verify your email address",
+                "intro": [
+                    "Please confirm that this is your email address.",
+                    "If you did not create an account, no further action is required."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Verify your email address",
+                "intro": [
+                    "Please confirm that this is your email address.",
+                    "If you did not create an account, no further action is required."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "reset_password": {
+            "plain": {
+                "subject": "Reset your Contract App password",
+                "intro": [
+                    "We received a request to reset the password of your account.",
+                    "If you did not request a password reset, no further action is required."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Reset your Contract App password",
+                "intro": [
+                    "We received a request to reset the password of your account."
+                ],
+                "action": {
+                    "text": "Reset password",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If you did not request a password reset, no further action is required."
+                ]
+            },
+            "code": {
+                "subject": "Reset your Contract App password",
+                "intro": [
+                    "We received a request to reset the password of your account.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If you did not request a password reset, no further action is required."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Reset your Contract App password",
+                "intro": [
+                    "We received a request to reset the password of your account.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Reset password",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If you did not request a password reset, no further action is required."
+                ]
+            },
+            "actor": {
+                "subject": "Reset your Contract App password",
+                "intro": [
+                    "We received a request to reset the password of your account.",
+                    "If you did not request a password reset, no further action is required."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Reset your Contract App password",
+                "intro": [
+                    "We received a request to reset the password of your account.",
+                    "If you did not request a password reset, no further action is required."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "password_changed": {
+            "plain": {
+                "subject": "Your Contract App password was changed",
+                "intro": [
+                    "The password of your account was just changed.",
+                    "If this was not you, reset your password immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Your Contract App password was changed",
+                "intro": [
+                    "The password of your account was just changed."
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was not you, reset your password immediately."
+                ]
+            },
+            "code": {
+                "subject": "Your Contract App password was changed",
+                "intro": [
+                    "The password of your account was just changed.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was not you, reset your password immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Your Contract App password was changed",
+                "intro": [
+                    "The password of your account was just changed.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was not you, reset your password immediately."
+                ]
+            },
+            "actor": {
+                "subject": "Your Contract App password was changed by an administrator",
+                "intro": [
+                    "An administrator changed the password of your account.",
+                    "If you did not expect this, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Your Contract App password was changed",
+                "intro": [
+                    "The password of your account was just changed.",
+                    "If this was not you, reset your password immediately."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "email_change_confirmation": {
+            "plain": {
+                "subject": "Confirm your new email address",
+                "intro": [
+                    "Please confirm that you want to use this address for your Contract App account.",
+                    "If you did not request this change, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Confirm your new email address",
+                "intro": [
+                    "Please confirm that you want to use this address for your Contract App account."
+                ],
+                "action": {
+                    "text": "Confirm email address",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If you did not request this change, you can ignore this email."
+                ]
+            },
+            "code": {
+                "subject": "Confirm your new email address",
+                "intro": [
+                    "Please confirm that you want to use this address for your Contract App account.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If you did not request this change, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Confirm your new email address",
+                "intro": [
+                    "Please confirm that you want to use this address for your Contract App account.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Confirm email address",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If you did not request this change, you can ignore this email."
+                ]
+            },
+            "actor": {
+                "subject": "Confirm your new email address",
+                "intro": [
+                    "Please confirm that you want to use this address for your Contract App account.",
+                    "If you did not request this change, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Confirm your new email address",
+                "intro": [
+                    "Please confirm that you want to use this address for your Contract App account.",
+                    "If you did not request this change, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "email_change_requested": {
+            "plain": {
+                "subject": "An email change was requested for your Contract App account",
+                "intro": [
+                    "Someone asked to change the email address of your account to :new_email.",
+                    "If this was not you, change your password and contact support."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "An email change was requested for your Contract App account",
+                "intro": [
+                    "Someone asked to change the email address of your account to :new_email."
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was not you, change your password and contact support."
+                ]
+            },
+            "code": {
+                "subject": "An email change was requested for your Contract App account",
+                "intro": [
+                    "Someone asked to change the email address of your account to :new_email.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was not you, change your password and contact support."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "An email change was requested for your Contract App account",
+                "intro": [
+                    "Someone asked to change the email address of your account to :new_email.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was not you, change your password and contact support."
+                ]
+            },
+            "actor": {
+                "subject": "An email change was requested for your Contract App account",
+                "intro": [
+                    "Someone asked to change the email address of your account to :new_email.",
+                    "If this was not you, change your password and contact support."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "An email change was requested for your Contract App account",
+                "intro": [
+                    "Someone asked to change the email address of your account to :new_email.",
+                    "If this was not you, change your password and contact support."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "email_changed": {
+            "plain": {
+                "subject": "Your Contract App email address was changed",
+                "intro": [
+                    "The email address of your account was changed to :new_email.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Your Contract App email address was changed",
+                "intro": [
+                    "The email address of your account was changed to :new_email."
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "code": {
+                "subject": "Your Contract App email address was changed",
+                "intro": [
+                    "The email address of your account was changed to :new_email.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Your Contract App email address was changed",
+                "intro": [
+                    "The email address of your account was changed to :new_email.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "actor": {
+                "subject": "Your Contract App email address was changed",
+                "intro": [
+                    "The email address of your account was changed to :new_email.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Your Contract App email address was changed",
+                "intro": [
+                    "The email address of your account was changed to :new_email.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "account_exists": {
+            "plain": {
+                "subject": "You already have a Contract App account",
+                "intro": [
+                    "Someone tried to use this email address for a new account or email change, but an account already uses it.",
+                    "If this was not you, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "You already have a Contract App account",
+                "intro": [
+                    "Someone tried to use this email address for a new account or email change, but an account already uses it."
+                ],
+                "action": {
+                    "text": "Sign in",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was not you, you can ignore this email."
+                ]
+            },
+            "code": {
+                "subject": "You already have a Contract App account",
+                "intro": [
+                    "Someone tried to use this email address for a new account or email change, but an account already uses it.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was not you, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "You already have a Contract App account",
+                "intro": [
+                    "Someone tried to use this email address for a new account or email change, but an account already uses it.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Sign in",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was not you, you can ignore this email."
+                ]
+            },
+            "actor": {
+                "subject": "You already have a Contract App account",
+                "intro": [
+                    "Someone tried to use this email address for a new account or email change, but an account already uses it.",
+                    "If this was not you, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "You already have a Contract App account",
+                "intro": [
+                    "Someone tried to use this email address for a new account or email change, but an account already uses it.",
+                    "If this was not you, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "invitation": {
+            "plain": {
+                "subject": "You are invited to Contract App",
+                "intro": [
+                    "You have been invited to create an account.",
+                    "If you did not expect this invitation, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "You are invited to Contract App",
+                "intro": [
+                    "You have been invited to create an account."
+                ],
+                "action": {
+                    "text": "Accept invitation",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If you did not expect this invitation, you can ignore this email."
+                ]
+            },
+            "code": {
+                "subject": "You are invited to Contract App",
+                "intro": [
+                    "You have been invited to create an account.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If you did not expect this invitation, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "You are invited to Contract App",
+                "intro": [
+                    "You have been invited to create an account.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Accept invitation",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If you did not expect this invitation, you can ignore this email."
+                ]
+            },
+            "actor": {
+                "subject": "You are invited to Contract App",
+                "intro": [
+                    "You have been invited to create an account.",
+                    "If you did not expect this invitation, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "You are invited to Contract App",
+                "intro": [
+                    "You have been invited to create an account.",
+                    "If you did not expect this invitation, you can ignore this email."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "new_device": {
+            "plain": {
+                "subject": "New sign-in to your Contract App account",
+                "intro": [
+                    "Your account was just accessed from a new device (:ip, :user_agent) at :time.",
+                    "If this was not you, sign out everywhere and change your password."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "New sign-in to your Contract App account",
+                "intro": [
+                    "Your account was just accessed from a new device (:ip, :user_agent) at :time."
+                ],
+                "action": {
+                    "text": "Review your sessions",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was not you, sign out everywhere and change your password."
+                ]
+            },
+            "code": {
+                "subject": "New sign-in to your Contract App account",
+                "intro": [
+                    "Your account was just accessed from a new device (:ip, :user_agent) at :time.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was not you, sign out everywhere and change your password."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "New sign-in to your Contract App account",
+                "intro": [
+                    "Your account was just accessed from a new device (:ip, :user_agent) at :time.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your sessions",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was not you, sign out everywhere and change your password."
+                ]
+            },
+            "actor": {
+                "subject": "New sign-in to your Contract App account",
+                "intro": [
+                    "Your account was just accessed from a new device (:ip, :user_agent) at :time.",
+                    "If this was not you, sign out everywhere and change your password."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "New sign-in to your Contract App account",
+                "intro": [
+                    "Your account was just accessed from a new device (203.0.113.7, :user_agent) at 2026-12-05 10:00.",
+                    "If this was not you, sign out everywhere and change your password."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "two_factor_enabled": {
+            "plain": {
+                "subject": "Two-factor authentication enabled",
+                "intro": [
+                    "Two-factor authentication was enabled on your account.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Two-factor authentication enabled",
+                "intro": [
+                    "Two-factor authentication was enabled on your account."
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "code": {
+                "subject": "Two-factor authentication enabled",
+                "intro": [
+                    "Two-factor authentication was enabled on your account.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Two-factor authentication enabled",
+                "intro": [
+                    "Two-factor authentication was enabled on your account.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "actor": {
+                "subject": "Two-factor authentication enabled",
+                "intro": [
+                    "Two-factor authentication was enabled on your account.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Two-factor authentication enabled",
+                "intro": [
+                    "Two-factor authentication was enabled on your account.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "two_factor_disabled": {
+            "plain": {
+                "subject": "Two-factor authentication disabled",
+                "intro": [
+                    "Two-factor authentication was disabled on your account.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Two-factor authentication disabled",
+                "intro": [
+                    "Two-factor authentication was disabled on your account."
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "code": {
+                "subject": "Two-factor authentication disabled",
+                "intro": [
+                    "Two-factor authentication was disabled on your account.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Two-factor authentication disabled",
+                "intro": [
+                    "Two-factor authentication was disabled on your account.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "actor": {
+                "subject": "Two-factor authentication disabled by an administrator",
+                "intro": [
+                    "An administrator disabled two-factor authentication on your account.",
+                    "If you did not expect this, contact support immediately and turn two-factor authentication back on."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Two-factor authentication disabled",
+                "intro": [
+                    "Two-factor authentication was disabled on your account.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "recovery_code_used": {
+            "plain": {
+                "subject": "A recovery code was used",
+                "intro": [
+                    "A recovery code was just used to sign in to your account. You have :remaining left.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "A recovery code was used",
+                "intro": [
+                    "A recovery code was just used to sign in to your account. You have :remaining left."
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "code": {
+                "subject": "A recovery code was used",
+                "intro": [
+                    "A recovery code was just used to sign in to your account. You have :remaining left.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "A recovery code was used",
+                "intro": [
+                    "A recovery code was just used to sign in to your account. You have :remaining left.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your account",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "actor": {
+                "subject": "A recovery code was used",
+                "intro": [
+                    "A recovery code was just used to sign in to your account. You have :remaining left.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "A recovery code was used",
+                "intro": [
+                    "A recovery code was just used to sign in to your account. You have :remaining left.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "passkey_added": {
+            "plain": {
+                "subject": "A passkey was added to your account",
+                "intro": [
+                    "A new passkey can now be used to sign in to your account.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "A passkey was added to your account",
+                "intro": [
+                    "A new passkey can now be used to sign in to your account."
+                ],
+                "action": {
+                    "text": "Review your passkeys",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "code": {
+                "subject": "A passkey was added to your account",
+                "intro": [
+                    "A new passkey can now be used to sign in to your account.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "A passkey was added to your account",
+                "intro": [
+                    "A new passkey can now be used to sign in to your account.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your passkeys",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "actor": {
+                "subject": "A passkey was added to your account",
+                "intro": [
+                    "A new passkey can now be used to sign in to your account.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "A passkey was added to your account",
+                "intro": [
+                    "A new passkey can now be used to sign in to your account.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "passkey_removed": {
+            "plain": {
+                "subject": "A passkey was removed from your account",
+                "intro": [
+                    "A passkey was removed from your account.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "A passkey was removed from your account",
+                "intro": [
+                    "A passkey was removed from your account."
+                ],
+                "action": {
+                    "text": "Review your passkeys",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "code": {
+                "subject": "A passkey was removed from your account",
+                "intro": [
+                    "A passkey was removed from your account.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "A passkey was removed from your account",
+                "intro": [
+                    "A passkey was removed from your account.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your passkeys",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was not you, contact support immediately."
+                ]
+            },
+            "actor": {
+                "subject": "An administrator removed a passkey from your account",
+                "intro": [
+                    "An administrator removed a passkey from your account. It can no longer be used to sign in.",
+                    "If you did not expect this, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "A passkey was removed from your account",
+                "intro": [
+                    "A passkey was removed from your account.",
+                    "If this was not you, contact support immediately."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "account_locked": {
+            "plain": {
+                "subject": "Your Contract App account was locked",
+                "intro": [
+                    "Your account was temporarily locked after too many failed sign-in attempts.",
+                    "If these attempts were not yours, consider changing your password."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Your Contract App account was locked",
+                "intro": [
+                    "Your account was temporarily locked after too many failed sign-in attempts."
+                ],
+                "action": {
+                    "text": "Reset your password",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If these attempts were not yours, consider changing your password."
+                ]
+            },
+            "code": {
+                "subject": "Your Contract App account was locked",
+                "intro": [
+                    "Your account was temporarily locked after too many failed sign-in attempts.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If these attempts were not yours, consider changing your password."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Your Contract App account was locked",
+                "intro": [
+                    "Your account was temporarily locked after too many failed sign-in attempts.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Reset your password",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If these attempts were not yours, consider changing your password."
+                ]
+            },
+            "actor": {
+                "subject": "Your Contract App account was locked by an administrator",
+                "intro": [
+                    "An administrator temporarily locked your account. You cannot sign in until the lock ends.",
+                    "If you did not expect this, contact support."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Your Contract App account was locked",
+                "intro": [
+                    "Your account was temporarily locked after too many failed sign-in attempts.",
+                    "If these attempts were not yours, consider changing your password."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "refresh_token_reuse": {
+            "plain": {
+                "subject": "Suspicious activity on your Contract App account",
+                "intro": [
+                    "We noticed suspicious activity on your account (:reason) and signed the affected session out.",
+                    "If this was not you, sign out everywhere and change your password."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Suspicious activity on your Contract App account",
+                "intro": [
+                    "We noticed suspicious activity on your account (:reason) and signed the affected session out."
+                ],
+                "action": {
+                    "text": "Review your sessions",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was not you, sign out everywhere and change your password."
+                ]
+            },
+            "code": {
+                "subject": "Suspicious activity on your Contract App account",
+                "intro": [
+                    "We noticed suspicious activity on your account (:reason) and signed the affected session out.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was not you, sign out everywhere and change your password."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Suspicious activity on your Contract App account",
+                "intro": [
+                    "We noticed suspicious activity on your account (:reason) and signed the affected session out.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your sessions",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was not you, sign out everywhere and change your password."
+                ]
+            },
+            "actor": {
+                "subject": "Suspicious activity on your Contract App account",
+                "intro": [
+                    "We noticed suspicious activity on your account (:reason) and signed the affected session out.",
+                    "If this was not you, sign out everywhere and change your password."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Suspicious activity on your Contract App account",
+                "intro": [
+                    "We noticed suspicious activity on your account (a reused session token) and signed the affected session out.",
+                    "If this was not you, sign out everywhere and change your password."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "sign_in_blocked": {
+            "plain": {
+                "subject": "We blocked a sign-in to your Contract App account",
+                "intro": [
+                    "We blocked an attempt to sign in to your account because it looked suspicious. Nobody was signed in.",
+                    "If this was you, try again later or from a device you usually use. If it was not you, change your password."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "We blocked a sign-in to your Contract App account",
+                "intro": [
+                    "We blocked an attempt to sign in to your account because it looked suspicious. Nobody was signed in."
+                ],
+                "action": {
+                    "text": "Review your sessions",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was you, try again later or from a device you usually use. If it was not you, change your password."
+                ]
+            },
+            "code": {
+                "subject": "We blocked a sign-in to your Contract App account",
+                "intro": [
+                    "We blocked an attempt to sign in to your account because it looked suspicious. Nobody was signed in.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was you, try again later or from a device you usually use. If it was not you, change your password."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "We blocked a sign-in to your Contract App account",
+                "intro": [
+                    "We blocked an attempt to sign in to your account because it looked suspicious. Nobody was signed in.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your sessions",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was you, try again later or from a device you usually use. If it was not you, change your password."
+                ]
+            },
+            "actor": {
+                "subject": "We blocked a sign-in to your Contract App account",
+                "intro": [
+                    "We blocked an attempt to sign in to your account because it looked suspicious. Nobody was signed in.",
+                    "If this was you, try again later or from a device you usually use. If it was not you, change your password."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "We blocked a sign-in to your Contract App account",
+                "intro": [
+                    "We blocked an attempt to sign in to your account because it looked suspicious. Nobody was signed in.",
+                    "If this was you, try again later or from a device you usually use. If it was not you, change your password."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "unusual_sign_in": {
+            "plain": {
+                "subject": "Unusual sign-in to your Contract App account",
+                "intro": [
+                    "Someone just signed in to your account in a way that looked unusual.",
+                    "If this was you, no action is needed. If it was not you, sign out everywhere and change your password right away."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Unusual sign-in to your Contract App account",
+                "intro": [
+                    "Someone just signed in to your account in a way that looked unusual."
+                ],
+                "action": {
+                    "text": "Review your sessions",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "This expires in 15 minutes.",
+                    "If this was you, no action is needed. If it was not you, sign out everywhere and change your password right away."
+                ]
+            },
+            "code": {
+                "subject": "Unusual sign-in to your Contract App account",
+                "intro": [
+                    "Someone just signed in to your account in a way that looked unusual.",
+                    "Your code: 123456",
+                    "This expires in 2 minutes.",
+                    "If this was you, no action is needed. If it was not you, sign out everywhere and change your password right away."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Unusual sign-in to your Contract App account",
+                "intro": [
+                    "Someone just signed in to your account in a way that looked unusual.",
+                    "Your code: 654321"
+                ],
+                "action": {
+                    "text": "Review your sessions",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "This expires in 1 minute.",
+                    "If this was you, no action is needed. If it was not you, sign out everywhere and change your password right away."
+                ]
+            },
+            "actor": {
+                "subject": "Unusual sign-in to your Contract App account",
+                "intro": [
+                    "Someone just signed in to your account in a way that looked unusual.",
+                    "If this was you, no action is needed. If it was not you, sign out everywhere and change your password right away."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Unusual sign-in to your Contract App account",
+                "intro": [
+                    "Someone just signed in to your account in a way that looked unusual.",
+                    "If this was you, no action is needed. If it was not you, sign out everywhere and change your password right away."
+                ],
+                "action": null,
+                "outro": []
+            }
+        }
+    },
+    "sk": {
+        "magic_link": {
+            "plain": {
+                "subject": "Váš prihlasovací odkaz do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tlačidla nižšie sa prihláste do aplikácie Contract App.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Váš prihlasovací odkaz do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tlačidla nižšie sa prihláste do aplikácie Contract App."
+                ],
+                "action": {
+                    "text": "Prihlásiť sa",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ]
+            },
+            "code": {
+                "subject": "Váš prihlasovací odkaz do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tlačidla nižšie sa prihláste do aplikácie Contract App.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Váš prihlasovací odkaz do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tlačidla nižšie sa prihláste do aplikácie Contract App.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Prihlásiť sa",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ]
+            },
+            "actor": {
+                "subject": "Váš prihlasovací odkaz do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tlačidla nižšie sa prihláste do aplikácie Contract App.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Váš prihlasovací odkaz do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tlačidla nižšie sa prihláste do aplikácie Contract App.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "email_otp": {
+            "plain": {
+                "subject": "Váš prihlasovací kód do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tohto kódu pokračujte v prihlasovaní do aplikácie Contract App.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Váš prihlasovací kód do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tohto kódu pokračujte v prihlasovaní do aplikácie Contract App."
+                ],
+                "action": {
+                    "text": "Pokračovať",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ]
+            },
+            "code": {
+                "subject": "Váš prihlasovací kód do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tohto kódu pokračujte v prihlasovaní do aplikácie Contract App.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Váš prihlasovací kód do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tohto kódu pokračujte v prihlasovaní do aplikácie Contract App.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Pokračovať",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ]
+            },
+            "actor": {
+                "subject": "Váš prihlasovací kód do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tohto kódu pokračujte v prihlasovaní do aplikácie Contract App.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Váš prihlasovací kód do aplikácie Contract App",
+                "intro": [
+                    "Pomocou tohto kódu pokračujte v prihlasovaní do aplikácie Contract App.",
+                    "Ak ste o to nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "verify_email": {
+            "plain": {
+                "subject": "Overte svoju e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že táto e-mailová adresa patrí vám.",
+                    "Ak ste si účet nevytvorili, nie je potrebné nič robiť."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Overte svoju e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že táto e-mailová adresa patrí vám."
+                ],
+                "action": {
+                    "text": "Overiť e-mailovú adresu",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste si účet nevytvorili, nie je potrebné nič robiť."
+                ]
+            },
+            "code": {
+                "subject": "Overte svoju e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že táto e-mailová adresa patrí vám.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste si účet nevytvorili, nie je potrebné nič robiť."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Overte svoju e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že táto e-mailová adresa patrí vám.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Overiť e-mailovú adresu",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste si účet nevytvorili, nie je potrebné nič robiť."
+                ]
+            },
+            "actor": {
+                "subject": "Overte svoju e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že táto e-mailová adresa patrí vám.",
+                    "Ak ste si účet nevytvorili, nie je potrebné nič robiť."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Overte svoju e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že táto e-mailová adresa patrí vám.",
+                    "Ak ste si účet nevytvorili, nie je potrebné nič robiť."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "reset_password": {
+            "plain": {
+                "subject": "Obnovenie hesla do aplikácie Contract App",
+                "intro": [
+                    "Dostali sme žiadosť o obnovenie hesla k vášmu účtu.",
+                    "Ak ste o obnovenie hesla nežiadali, nie je potrebné nič robiť."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Obnovenie hesla do aplikácie Contract App",
+                "intro": [
+                    "Dostali sme žiadosť o obnovenie hesla k vášmu účtu."
+                ],
+                "action": {
+                    "text": "Obnoviť heslo",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste o obnovenie hesla nežiadali, nie je potrebné nič robiť."
+                ]
+            },
+            "code": {
+                "subject": "Obnovenie hesla do aplikácie Contract App",
+                "intro": [
+                    "Dostali sme žiadosť o obnovenie hesla k vášmu účtu.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste o obnovenie hesla nežiadali, nie je potrebné nič robiť."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Obnovenie hesla do aplikácie Contract App",
+                "intro": [
+                    "Dostali sme žiadosť o obnovenie hesla k vášmu účtu.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Obnoviť heslo",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste o obnovenie hesla nežiadali, nie je potrebné nič robiť."
+                ]
+            },
+            "actor": {
+                "subject": "Obnovenie hesla do aplikácie Contract App",
+                "intro": [
+                    "Dostali sme žiadosť o obnovenie hesla k vášmu účtu.",
+                    "Ak ste o obnovenie hesla nežiadali, nie je potrebné nič robiť."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Obnovenie hesla do aplikácie Contract App",
+                "intro": [
+                    "Dostali sme žiadosť o obnovenie hesla k vášmu účtu.",
+                    "Ak ste o obnovenie hesla nežiadali, nie je potrebné nič robiť."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "password_changed": {
+            "plain": {
+                "subject": "Vaše heslo do aplikácie Contract App bolo zmenené",
+                "intro": [
+                    "Heslo k vášmu účtu bolo práve zmenené.",
+                    "Ak ste to neboli vy, okamžite si obnovte heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Vaše heslo do aplikácie Contract App bolo zmenené",
+                "intro": [
+                    "Heslo k vášmu účtu bolo práve zmenené."
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to neboli vy, okamžite si obnovte heslo."
+                ]
+            },
+            "code": {
+                "subject": "Vaše heslo do aplikácie Contract App bolo zmenené",
+                "intro": [
+                    "Heslo k vášmu účtu bolo práve zmenené.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to neboli vy, okamžite si obnovte heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Vaše heslo do aplikácie Contract App bolo zmenené",
+                "intro": [
+                    "Heslo k vášmu účtu bolo práve zmenené.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to neboli vy, okamžite si obnovte heslo."
+                ]
+            },
+            "actor": {
+                "subject": "Vaše heslo do aplikácie Contract App zmenil administrátor",
+                "intro": [
+                    "Administrátor zmenil heslo k vášmu účtu.",
+                    "Ak ste to nečakali, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Vaše heslo do aplikácie Contract App bolo zmenené",
+                "intro": [
+                    "Heslo k vášmu účtu bolo práve zmenené.",
+                    "Ak ste to neboli vy, okamžite si obnovte heslo."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "email_change_confirmation": {
+            "plain": {
+                "subject": "Potvrďte svoju novú e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že chcete túto adresu používať pre svoj účet v aplikácii Contract App.",
+                    "Ak ste o túto zmenu nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Potvrďte svoju novú e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že chcete túto adresu používať pre svoj účet v aplikácii Contract App."
+                ],
+                "action": {
+                    "text": "Potvrdiť e-mailovú adresu",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste o túto zmenu nežiadali, tento e-mail môžete ignorovať."
+                ]
+            },
+            "code": {
+                "subject": "Potvrďte svoju novú e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že chcete túto adresu používať pre svoj účet v aplikácii Contract App.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste o túto zmenu nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Potvrďte svoju novú e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že chcete túto adresu používať pre svoj účet v aplikácii Contract App.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Potvrdiť e-mailovú adresu",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste o túto zmenu nežiadali, tento e-mail môžete ignorovať."
+                ]
+            },
+            "actor": {
+                "subject": "Potvrďte svoju novú e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že chcete túto adresu používať pre svoj účet v aplikácii Contract App.",
+                    "Ak ste o túto zmenu nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Potvrďte svoju novú e-mailovú adresu",
+                "intro": [
+                    "Potvrďte, že chcete túto adresu používať pre svoj účet v aplikácii Contract App.",
+                    "Ak ste o túto zmenu nežiadali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "email_change_requested": {
+            "plain": {
+                "subject": "Žiadosť o zmenu e-mailovej adresy vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Niekto požiadal o zmenu e-mailovej adresy vášho účtu na :new_email.",
+                    "Ak ste to neboli vy, zmeňte si heslo a kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Žiadosť o zmenu e-mailovej adresy vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Niekto požiadal o zmenu e-mailovej adresy vášho účtu na :new_email."
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to neboli vy, zmeňte si heslo a kontaktujte podporu."
+                ]
+            },
+            "code": {
+                "subject": "Žiadosť o zmenu e-mailovej adresy vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Niekto požiadal o zmenu e-mailovej adresy vášho účtu na :new_email.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to neboli vy, zmeňte si heslo a kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Žiadosť o zmenu e-mailovej adresy vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Niekto požiadal o zmenu e-mailovej adresy vášho účtu na :new_email.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to neboli vy, zmeňte si heslo a kontaktujte podporu."
+                ]
+            },
+            "actor": {
+                "subject": "Žiadosť o zmenu e-mailovej adresy vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Niekto požiadal o zmenu e-mailovej adresy vášho účtu na :new_email.",
+                    "Ak ste to neboli vy, zmeňte si heslo a kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Žiadosť o zmenu e-mailovej adresy vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Niekto požiadal o zmenu e-mailovej adresy vášho účtu na :new_email.",
+                    "Ak ste to neboli vy, zmeňte si heslo a kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "email_changed": {
+            "plain": {
+                "subject": "E-mailová adresa vášho účtu v aplikácii Contract App bola zmenená",
+                "intro": [
+                    "E-mailová adresa vášho účtu bola zmenená na :new_email.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "E-mailová adresa vášho účtu v aplikácii Contract App bola zmenená",
+                "intro": [
+                    "E-mailová adresa vášho účtu bola zmenená na :new_email."
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "code": {
+                "subject": "E-mailová adresa vášho účtu v aplikácii Contract App bola zmenená",
+                "intro": [
+                    "E-mailová adresa vášho účtu bola zmenená na :new_email.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "E-mailová adresa vášho účtu v aplikácii Contract App bola zmenená",
+                "intro": [
+                    "E-mailová adresa vášho účtu bola zmenená na :new_email.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "actor": {
+                "subject": "E-mailová adresa vášho účtu v aplikácii Contract App bola zmenená",
+                "intro": [
+                    "E-mailová adresa vášho účtu bola zmenená na :new_email.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "E-mailová adresa vášho účtu v aplikácii Contract App bola zmenená",
+                "intro": [
+                    "E-mailová adresa vášho účtu bola zmenená na :new_email.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "account_exists": {
+            "plain": {
+                "subject": "V aplikácii Contract App už máte účet",
+                "intro": [
+                    "Niekto sa pokúsil použiť túto e-mailovú adresu pre nový účet alebo pri zmene e-mailu, ale už ju používa existujúci účet.",
+                    "Ak ste to neboli vy, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "V aplikácii Contract App už máte účet",
+                "intro": [
+                    "Niekto sa pokúsil použiť túto e-mailovú adresu pre nový účet alebo pri zmene e-mailu, ale už ju používa existujúci účet."
+                ],
+                "action": {
+                    "text": "Prihlásiť sa",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to neboli vy, tento e-mail môžete ignorovať."
+                ]
+            },
+            "code": {
+                "subject": "V aplikácii Contract App už máte účet",
+                "intro": [
+                    "Niekto sa pokúsil použiť túto e-mailovú adresu pre nový účet alebo pri zmene e-mailu, ale už ju používa existujúci účet.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to neboli vy, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "V aplikácii Contract App už máte účet",
+                "intro": [
+                    "Niekto sa pokúsil použiť túto e-mailovú adresu pre nový účet alebo pri zmene e-mailu, ale už ju používa existujúci účet.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Prihlásiť sa",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to neboli vy, tento e-mail môžete ignorovať."
+                ]
+            },
+            "actor": {
+                "subject": "V aplikácii Contract App už máte účet",
+                "intro": [
+                    "Niekto sa pokúsil použiť túto e-mailovú adresu pre nový účet alebo pri zmene e-mailu, ale už ju používa existujúci účet.",
+                    "Ak ste to neboli vy, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "V aplikácii Contract App už máte účet",
+                "intro": [
+                    "Niekto sa pokúsil použiť túto e-mailovú adresu pre nový účet alebo pri zmene e-mailu, ale už ju používa existujúci účet.",
+                    "Ak ste to neboli vy, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "invitation": {
+            "plain": {
+                "subject": "Pozvánka do aplikácie Contract App",
+                "intro": [
+                    "Dostali ste pozvánku na vytvorenie účtu.",
+                    "Ak ste túto pozvánku nečakali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Pozvánka do aplikácie Contract App",
+                "intro": [
+                    "Dostali ste pozvánku na vytvorenie účtu."
+                ],
+                "action": {
+                    "text": "Prijať pozvánku",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste túto pozvánku nečakali, tento e-mail môžete ignorovať."
+                ]
+            },
+            "code": {
+                "subject": "Pozvánka do aplikácie Contract App",
+                "intro": [
+                    "Dostali ste pozvánku na vytvorenie účtu.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste túto pozvánku nečakali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Pozvánka do aplikácie Contract App",
+                "intro": [
+                    "Dostali ste pozvánku na vytvorenie účtu.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Prijať pozvánku",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste túto pozvánku nečakali, tento e-mail môžete ignorovať."
+                ]
+            },
+            "actor": {
+                "subject": "Pozvánka do aplikácie Contract App",
+                "intro": [
+                    "Dostali ste pozvánku na vytvorenie účtu.",
+                    "Ak ste túto pozvánku nečakali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Pozvánka do aplikácie Contract App",
+                "intro": [
+                    "Dostali ste pozvánku na vytvorenie účtu.",
+                    "Ak ste túto pozvánku nečakali, tento e-mail môžete ignorovať."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "new_device": {
+            "plain": {
+                "subject": "Nové prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve prihlásilo nové zariadenie (:ip, :user_agent), čas prihlásenia: :time.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Nové prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve prihlásilo nové zariadenie (:ip, :user_agent), čas prihlásenia: :time."
+                ],
+                "action": {
+                    "text": "Skontrolovať relácie",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ]
+            },
+            "code": {
+                "subject": "Nové prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve prihlásilo nové zariadenie (:ip, :user_agent), čas prihlásenia: :time.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Nové prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve prihlásilo nové zariadenie (:ip, :user_agent), čas prihlásenia: :time.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať relácie",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ]
+            },
+            "actor": {
+                "subject": "Nové prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve prihlásilo nové zariadenie (:ip, :user_agent), čas prihlásenia: :time.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Nové prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve prihlásilo nové zariadenie (203.0.113.7, :user_agent), čas prihlásenia: 2026-12-05 10:00.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "two_factor_enabled": {
+            "plain": {
+                "subject": "Dvojfaktorové overenie bolo zapnuté",
+                "intro": [
+                    "Vo vašom účte bolo zapnuté dvojfaktorové overenie.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Dvojfaktorové overenie bolo zapnuté",
+                "intro": [
+                    "Vo vašom účte bolo zapnuté dvojfaktorové overenie."
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "code": {
+                "subject": "Dvojfaktorové overenie bolo zapnuté",
+                "intro": [
+                    "Vo vašom účte bolo zapnuté dvojfaktorové overenie.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Dvojfaktorové overenie bolo zapnuté",
+                "intro": [
+                    "Vo vašom účte bolo zapnuté dvojfaktorové overenie.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "actor": {
+                "subject": "Dvojfaktorové overenie bolo zapnuté",
+                "intro": [
+                    "Vo vašom účte bolo zapnuté dvojfaktorové overenie.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Dvojfaktorové overenie bolo zapnuté",
+                "intro": [
+                    "Vo vašom účte bolo zapnuté dvojfaktorové overenie.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "two_factor_disabled": {
+            "plain": {
+                "subject": "Dvojfaktorové overenie bolo vypnuté",
+                "intro": [
+                    "Vo vašom účte bolo vypnuté dvojfaktorové overenie.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Dvojfaktorové overenie bolo vypnuté",
+                "intro": [
+                    "Vo vašom účte bolo vypnuté dvojfaktorové overenie."
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "code": {
+                "subject": "Dvojfaktorové overenie bolo vypnuté",
+                "intro": [
+                    "Vo vašom účte bolo vypnuté dvojfaktorové overenie.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Dvojfaktorové overenie bolo vypnuté",
+                "intro": [
+                    "Vo vašom účte bolo vypnuté dvojfaktorové overenie.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "actor": {
+                "subject": "Dvojfaktorové overenie vypol administrátor",
+                "intro": [
+                    "Administrátor vypol vo vašom účte dvojfaktorové overenie.",
+                    "Ak ste to nečakali, okamžite kontaktujte podporu a dvojfaktorové overenie znova zapnite."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Dvojfaktorové overenie bolo vypnuté",
+                "intro": [
+                    "Vo vašom účte bolo vypnuté dvojfaktorové overenie.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "recovery_code_used": {
+            "plain": {
+                "subject": "Bol použitý záchranný kód",
+                "intro": [
+                    "Na prihlásenie do vášho účtu bol práve použitý záchranný kód. Zostávajúce záchranné kódy: :remaining.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Bol použitý záchranný kód",
+                "intro": [
+                    "Na prihlásenie do vášho účtu bol práve použitý záchranný kód. Zostávajúce záchranné kódy: :remaining."
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "code": {
+                "subject": "Bol použitý záchranný kód",
+                "intro": [
+                    "Na prihlásenie do vášho účtu bol práve použitý záchranný kód. Zostávajúce záchranné kódy: :remaining.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Bol použitý záchranný kód",
+                "intro": [
+                    "Na prihlásenie do vášho účtu bol práve použitý záchranný kód. Zostávajúce záchranné kódy: :remaining.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať účet",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "actor": {
+                "subject": "Bol použitý záchranný kód",
+                "intro": [
+                    "Na prihlásenie do vášho účtu bol práve použitý záchranný kód. Zostávajúce záchranné kódy: :remaining.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Bol použitý záchranný kód",
+                "intro": [
+                    "Na prihlásenie do vášho účtu bol práve použitý záchranný kód. Zostávajúce záchranné kódy: :remaining.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "passkey_added": {
+            "plain": {
+                "subject": "K vášmu účtu bol pridaný prístupový kľúč",
+                "intro": [
+                    "Na prihlásenie do vášho účtu teraz možno použiť nový prístupový kľúč.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "K vášmu účtu bol pridaný prístupový kľúč",
+                "intro": [
+                    "Na prihlásenie do vášho účtu teraz možno použiť nový prístupový kľúč."
+                ],
+                "action": {
+                    "text": "Skontrolovať prístupové kľúče",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "code": {
+                "subject": "K vášmu účtu bol pridaný prístupový kľúč",
+                "intro": [
+                    "Na prihlásenie do vášho účtu teraz možno použiť nový prístupový kľúč.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "K vášmu účtu bol pridaný prístupový kľúč",
+                "intro": [
+                    "Na prihlásenie do vášho účtu teraz možno použiť nový prístupový kľúč.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať prístupové kľúče",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "actor": {
+                "subject": "K vášmu účtu bol pridaný prístupový kľúč",
+                "intro": [
+                    "Na prihlásenie do vášho účtu teraz možno použiť nový prístupový kľúč.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "K vášmu účtu bol pridaný prístupový kľúč",
+                "intro": [
+                    "Na prihlásenie do vášho účtu teraz možno použiť nový prístupový kľúč.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "passkey_removed": {
+            "plain": {
+                "subject": "Z vášho účtu bol odstránený prístupový kľúč",
+                "intro": [
+                    "Z vášho účtu bol odstránený prístupový kľúč.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Z vášho účtu bol odstránený prístupový kľúč",
+                "intro": [
+                    "Z vášho účtu bol odstránený prístupový kľúč."
+                ],
+                "action": {
+                    "text": "Skontrolovať prístupové kľúče",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "code": {
+                "subject": "Z vášho účtu bol odstránený prístupový kľúč",
+                "intro": [
+                    "Z vášho účtu bol odstránený prístupový kľúč.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Z vášho účtu bol odstránený prístupový kľúč",
+                "intro": [
+                    "Z vášho účtu bol odstránený prístupový kľúč.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať prístupové kľúče",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ]
+            },
+            "actor": {
+                "subject": "Administrátor odstránil z vášho účtu prístupový kľúč",
+                "intro": [
+                    "Administrátor odstránil z vášho účtu prístupový kľúč. Na prihlásenie ho už nemožno použiť.",
+                    "Ak ste to nečakali, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Z vášho účtu bol odstránený prístupový kľúč",
+                "intro": [
+                    "Z vášho účtu bol odstránený prístupový kľúč.",
+                    "Ak ste to neboli vy, okamžite kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "account_locked": {
+            "plain": {
+                "subject": "Váš účet v aplikácii Contract App bol zablokovaný",
+                "intro": [
+                    "Váš účet bol po príliš veľkom počte neúspešných pokusov o prihlásenie dočasne zablokovaný.",
+                    "Ak ste tieto pokusy nevykonali vy, zvážte zmenu hesla."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Váš účet v aplikácii Contract App bol zablokovaný",
+                "intro": [
+                    "Váš účet bol po príliš veľkom počte neúspešných pokusov o prihlásenie dočasne zablokovaný."
+                ],
+                "action": {
+                    "text": "Obnoviť heslo",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste tieto pokusy nevykonali vy, zvážte zmenu hesla."
+                ]
+            },
+            "code": {
+                "subject": "Váš účet v aplikácii Contract App bol zablokovaný",
+                "intro": [
+                    "Váš účet bol po príliš veľkom počte neúspešných pokusov o prihlásenie dočasne zablokovaný.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste tieto pokusy nevykonali vy, zvážte zmenu hesla."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Váš účet v aplikácii Contract App bol zablokovaný",
+                "intro": [
+                    "Váš účet bol po príliš veľkom počte neúspešných pokusov o prihlásenie dočasne zablokovaný.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Obnoviť heslo",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste tieto pokusy nevykonali vy, zvážte zmenu hesla."
+                ]
+            },
+            "actor": {
+                "subject": "Váš účet v aplikácii Contract App zablokoval administrátor",
+                "intro": [
+                    "Administrátor dočasne zablokoval váš účet. Kým blokovanie neskončí, nemôžete sa prihlásiť.",
+                    "Ak ste to nečakali, kontaktujte podporu."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Váš účet v aplikácii Contract App bol zablokovaný",
+                "intro": [
+                    "Váš účet bol po príliš veľkom počte neúspešných pokusov o prihlásenie dočasne zablokovaný.",
+                    "Ak ste tieto pokusy nevykonali vy, zvážte zmenu hesla."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "refresh_token_reuse": {
+            "plain": {
+                "subject": "Podozrivá aktivita vo vašom účte v aplikácii Contract App",
+                "intro": [
+                    "Vo vašom účte sme zaznamenali podozrivú aktivitu (:reason) a dotknutú reláciu sme odhlásili.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Podozrivá aktivita vo vašom účte v aplikácii Contract App",
+                "intro": [
+                    "Vo vašom účte sme zaznamenali podozrivú aktivitu (:reason) a dotknutú reláciu sme odhlásili."
+                ],
+                "action": {
+                    "text": "Skontrolovať relácie",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ]
+            },
+            "code": {
+                "subject": "Podozrivá aktivita vo vašom účte v aplikácii Contract App",
+                "intro": [
+                    "Vo vašom účte sme zaznamenali podozrivú aktivitu (:reason) a dotknutú reláciu sme odhlásili.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Podozrivá aktivita vo vašom účte v aplikácii Contract App",
+                "intro": [
+                    "Vo vašom účte sme zaznamenali podozrivú aktivitu (:reason) a dotknutú reláciu sme odhlásili.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať relácie",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ]
+            },
+            "actor": {
+                "subject": "Podozrivá aktivita vo vašom účte v aplikácii Contract App",
+                "intro": [
+                    "Vo vašom účte sme zaznamenali podozrivú aktivitu (:reason) a dotknutú reláciu sme odhlásili.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Podozrivá aktivita vo vašom účte v aplikácii Contract App",
+                "intro": [
+                    "Vo vašom účte sme zaznamenali podozrivú aktivitu (opätovne použitý token relácie) a dotknutú reláciu sme odhlásili.",
+                    "Ak ste to neboli vy, odhláste sa na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "sign_in_blocked": {
+            "plain": {
+                "subject": "Zablokovali sme prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Zablokovali sme pokus o prihlásenie do vášho účtu, pretože vyzeral podozrivo. Nikto sa neprihlásil.",
+                    "Ak ste to boli vy, skúste to neskôr alebo zo zariadenia, ktoré bežne používate. Ak ste to neboli vy, zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Zablokovali sme prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Zablokovali sme pokus o prihlásenie do vášho účtu, pretože vyzeral podozrivo. Nikto sa neprihlásil."
+                ],
+                "action": {
+                    "text": "Skontrolovať relácie",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to boli vy, skúste to neskôr alebo zo zariadenia, ktoré bežne používate. Ak ste to neboli vy, zmeňte si heslo."
+                ]
+            },
+            "code": {
+                "subject": "Zablokovali sme prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Zablokovali sme pokus o prihlásenie do vášho účtu, pretože vyzeral podozrivo. Nikto sa neprihlásil.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to boli vy, skúste to neskôr alebo zo zariadenia, ktoré bežne používate. Ak ste to neboli vy, zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Zablokovali sme prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Zablokovali sme pokus o prihlásenie do vášho účtu, pretože vyzeral podozrivo. Nikto sa neprihlásil.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať relácie",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to boli vy, skúste to neskôr alebo zo zariadenia, ktoré bežne používate. Ak ste to neboli vy, zmeňte si heslo."
+                ]
+            },
+            "actor": {
+                "subject": "Zablokovali sme prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Zablokovali sme pokus o prihlásenie do vášho účtu, pretože vyzeral podozrivo. Nikto sa neprihlásil.",
+                    "Ak ste to boli vy, skúste to neskôr alebo zo zariadenia, ktoré bežne používate. Ak ste to neboli vy, zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Zablokovali sme prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Zablokovali sme pokus o prihlásenie do vášho účtu, pretože vyzeral podozrivo. Nikto sa neprihlásil.",
+                    "Ak ste to boli vy, skúste to neskôr alebo zo zariadenia, ktoré bežne používate. Ak ste to neboli vy, zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            }
+        },
+        "unusual_sign_in": {
+            "plain": {
+                "subject": "Nezvyčajné prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve niekto prihlásil spôsobom, ktorý vyzeral nezvyčajne.",
+                    "Ak ste to boli vy, nemusíte nič robiť. Ak ste to neboli vy, okamžite sa odhláste na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "link": {
+                "subject": "Nezvyčajné prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve niekto prihlásil spôsobom, ktorý vyzeral nezvyčajne."
+                ],
+                "action": {
+                    "text": "Skontrolovať relácie",
+                    "url": "https://users.app.test/auth#token=abc"
+                },
+                "outro": [
+                    "Platnosť vyprší o 15 minút.",
+                    "Ak ste to boli vy, nemusíte nič robiť. Ak ste to neboli vy, okamžite sa odhláste na všetkých zariadeniach a zmeňte si heslo."
+                ]
+            },
+            "code": {
+                "subject": "Nezvyčajné prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve niekto prihlásil spôsobom, ktorý vyzeral nezvyčajne.",
+                    "Váš kód: 123456",
+                    "Platnosť vyprší o 2 minúty.",
+                    "Ak ste to boli vy, nemusíte nič robiť. Ak ste to neboli vy, okamžite sa odhláste na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "one_minute": {
+                "subject": "Nezvyčajné prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve niekto prihlásil spôsobom, ktorý vyzeral nezvyčajne.",
+                    "Váš kód: 654321"
+                ],
+                "action": {
+                    "text": "Skontrolovať relácie",
+                    "url": "https://users.app.test/x"
+                },
+                "outro": [
+                    "Platnosť vyprší o 1 minútu.",
+                    "Ak ste to boli vy, nemusíte nič robiť. Ak ste to neboli vy, okamžite sa odhláste na všetkých zariadeniach a zmeňte si heslo."
+                ]
+            },
+            "actor": {
+                "subject": "Nezvyčajné prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve niekto prihlásil spôsobom, ktorý vyzeral nezvyčajne.",
+                    "Ak ste to boli vy, nemusíte nič robiť. Ak ste to neboli vy, okamžite sa odhláste na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            },
+            "replacements": {
+                "subject": "Nezvyčajné prihlásenie do vášho účtu v aplikácii Contract App",
+                "intro": [
+                    "Do vášho účtu sa práve niekto prihlásil spôsobom, ktorý vyzeral nezvyčajne.",
+                    "Ak ste to boli vy, nemusíte nič robiť. Ak ste to neboli vy, okamžite sa odhláste na všetkých zariadeniach a zmeňte si heslo."
+                ],
+                "action": null,
+                "outro": []
+            }
+        }
+    }
+}

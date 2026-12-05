@@ -1,0 +1,363 @@
+{
+    "prefix": "users/auth",
+    "name": "authentication.users.",
+    "routes": [
+        {
+            "group": "login",
+            "method": "POST",
+            "uri": "login",
+            "name": "login",
+            "authenticated": false
+        },
+        {
+            "group": "login",
+            "method": "POST",
+            "uri": "login/magic-link",
+            "name": "login.magic-link",
+            "authenticated": false
+        },
+        {
+            "group": "login",
+            "method": "POST",
+            "uri": "login/magic-link/consume",
+            "name": "login.magic-link.consume",
+            "authenticated": false
+        },
+        {
+            "group": "login",
+            "method": "POST",
+            "uri": "login/otp",
+            "name": "login.otp",
+            "authenticated": false
+        },
+        {
+            "group": "login",
+            "method": "POST",
+            "uri": "login/otp/verify",
+            "name": "login.otp.verify",
+            "authenticated": false
+        },
+        {
+            "group": "login",
+            "method": "POST",
+            "uri": "login/passkey/options",
+            "name": "login.passkey.options",
+            "authenticated": false
+        },
+        {
+            "group": "login",
+            "method": "POST",
+            "uri": "login/passkey",
+            "name": "login.passkey",
+            "authenticated": false
+        },
+        {
+            "group": "challenge",
+            "method": "POST",
+            "uri": "challenge/two-factor",
+            "name": "challenge.two-factor",
+            "authenticated": false
+        },
+        {
+            "group": "challenge",
+            "method": "POST",
+            "uri": "challenge/two-factor/enrol",
+            "name": "challenge.two-factor.enrol",
+            "authenticated": false
+        },
+        {
+            "group": "challenge",
+            "method": "POST",
+            "uri": "challenge/two-factor/enrol/confirm",
+            "name": "challenge.two-factor.enrol.confirm",
+            "authenticated": false
+        },
+        {
+            "group": "challenge",
+            "method": "POST",
+            "uri": "challenge/passkey/options",
+            "name": "challenge.passkey.options",
+            "authenticated": false
+        },
+        {
+            "group": "challenge",
+            "method": "POST",
+            "uri": "challenge/passkey",
+            "name": "challenge.passkey",
+            "authenticated": false
+        },
+        {
+            "group": "challenge",
+            "method": "POST",
+            "uri": "challenge/passkey/enrol/options",
+            "name": "challenge.passkey.enrol.options",
+            "authenticated": false
+        },
+        {
+            "group": "challenge",
+            "method": "POST",
+            "uri": "challenge/passkey/enrol",
+            "name": "challenge.passkey.enrol",
+            "authenticated": false
+        },
+        {
+            "group": "tokens",
+            "method": "POST",
+            "uri": "refresh",
+            "name": "refresh",
+            "authenticated": false
+        },
+        {
+            "group": "registration",
+            "method": "POST",
+            "uri": "register",
+            "name": "register",
+            "authenticated": false
+        },
+        {
+            "group": "invitations",
+            "method": "POST",
+            "uri": "invitations/preview",
+            "name": "invitations.preview",
+            "authenticated": false
+        },
+        {
+            "group": "invitations",
+            "method": "POST",
+            "uri": "invitations/accept",
+            "name": "invitations.accept",
+            "authenticated": false
+        },
+        {
+            "group": "passwords",
+            "method": "POST",
+            "uri": "password/forgot",
+            "name": "password.forgot",
+            "authenticated": false
+        },
+        {
+            "group": "passwords",
+            "method": "POST",
+            "uri": "password/reset",
+            "name": "password.reset",
+            "authenticated": false
+        },
+        {
+            "group": "passwords",
+            "method": "PUT",
+            "uri": "password",
+            "name": "password.update",
+            "authenticated": true
+        },
+        {
+            "group": "email",
+            "method": "POST",
+            "uri": "email/verify",
+            "name": "email.verify",
+            "authenticated": false
+        },
+        {
+            "group": "email",
+            "method": "POST",
+            "uri": "email/verification/resend",
+            "name": "email.resend",
+            "authenticated": false
+        },
+        {
+            "group": "email",
+            "method": "POST",
+            "uri": "email/verification",
+            "name": "email.send",
+            "authenticated": true
+        },
+        {
+            "group": "email",
+            "method": "POST",
+            "uri": "email/change",
+            "name": "email.change",
+            "authenticated": true
+        },
+        {
+            "group": "email",
+            "method": "POST",
+            "uri": "email/change/confirm",
+            "name": "email.change.confirm",
+            "authenticated": false
+        },
+        {
+            "group": "account",
+            "method": "GET",
+            "uri": "me",
+            "name": "me",
+            "authenticated": true
+        },
+        {
+            "group": "account",
+            "method": "PATCH",
+            "uri": "locale",
+            "name": "locale",
+            "authenticated": true
+        },
+        {
+            "group": "account",
+            "method": "POST",
+            "uri": "reauthenticate",
+            "name": "reauthenticate",
+            "authenticated": true
+        },
+        {
+            "group": "account",
+            "method": "POST",
+            "uri": "reauthenticate/passkey/options",
+            "name": "reauthenticate.passkey.options",
+            "authenticated": true
+        },
+        {
+            "group": "account",
+            "method": "POST",
+            "uri": "reauthenticate/otp",
+            "name": "reauthenticate.otp",
+            "authenticated": true
+        },
+        {
+            "group": "account",
+            "method": "GET",
+            "uri": "activity",
+            "name": "activity",
+            "authenticated": true
+        },
+        {
+            "group": "sessions",
+            "method": "POST",
+            "uri": "logout",
+            "name": "logout",
+            "authenticated": true
+        },
+        {
+            "group": "sessions",
+            "method": "POST",
+            "uri": "logout/others",
+            "name": "logout.others",
+            "authenticated": true
+        },
+        {
+            "group": "sessions",
+            "method": "POST",
+            "uri": "logout/everywhere",
+            "name": "logout.everywhere",
+            "authenticated": true
+        },
+        {
+            "group": "sessions",
+            "method": "GET",
+            "uri": "sessions",
+            "name": "sessions",
+            "authenticated": true
+        },
+        {
+            "group": "sessions",
+            "method": "DELETE",
+            "uri": "sessions/{session}",
+            "name": "sessions.destroy",
+            "authenticated": true
+        },
+        {
+            "group": "two-factor",
+            "method": "GET",
+            "uri": "two-factor",
+            "name": "two-factor.show",
+            "authenticated": true
+        },
+        {
+            "group": "two-factor",
+            "method": "POST",
+            "uri": "two-factor",
+            "name": "two-factor.enable",
+            "authenticated": true
+        },
+        {
+            "group": "two-factor",
+            "method": "POST",
+            "uri": "two-factor/confirm",
+            "name": "two-factor.confirm",
+            "authenticated": true
+        },
+        {
+            "group": "two-factor",
+            "method": "DELETE",
+            "uri": "two-factor",
+            "name": "two-factor.disable",
+            "authenticated": true
+        },
+        {
+            "group": "two-factor",
+            "method": "POST",
+            "uri": "two-factor/recovery-codes",
+            "name": "two-factor.recovery-codes",
+            "authenticated": true
+        },
+        {
+            "group": "invitations.manage",
+            "method": "GET",
+            "uri": "invitations",
+            "name": "invitations.index",
+            "authenticated": true
+        },
+        {
+            "group": "invitations.manage",
+            "method": "POST",
+            "uri": "invitations",
+            "name": "invitations.store",
+            "authenticated": true
+        },
+        {
+            "group": "invitations.manage",
+            "method": "POST",
+            "uri": "invitations/{invitation}/resend",
+            "name": "invitations.resend",
+            "authenticated": true
+        },
+        {
+            "group": "invitations.manage",
+            "method": "DELETE",
+            "uri": "invitations/{invitation}",
+            "name": "invitations.destroy",
+            "authenticated": true
+        },
+        {
+            "group": "passkeys",
+            "method": "GET",
+            "uri": "passkeys",
+            "name": "passkeys.index",
+            "authenticated": true
+        },
+        {
+            "group": "passkeys",
+            "method": "POST",
+            "uri": "passkeys/options",
+            "name": "passkeys.options",
+            "authenticated": true
+        },
+        {
+            "group": "passkeys",
+            "method": "POST",
+            "uri": "passkeys",
+            "name": "passkeys.store",
+            "authenticated": true
+        },
+        {
+            "group": "passkeys",
+            "method": "PATCH",
+            "uri": "passkeys/{passkey}",
+            "name": "passkeys.update",
+            "authenticated": true
+        },
+        {
+            "group": "passkeys",
+            "method": "DELETE",
+            "uri": "passkeys/{passkey}",
+            "name": "passkeys.destroy",
+            "authenticated": true
+        }
+    ]
+}

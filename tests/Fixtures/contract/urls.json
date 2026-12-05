@@ -1,0 +1,13 @@
+{
+    "users.magic_link": "https://users.app.test/auth/magic-link?guard=users#token=a%2Bb%2Fc%3Dd%20%C3%BC",
+    "users.verify_email": "https://users.app.test/auth/verify-email?guard=users#token=a%2Bb%2Fc%3Dd%20%C3%BC",
+    "users.reset_password": "https://users.app.test/auth/reset-password?guard=users#token=a%2Bb%2Fc%3Dd%20%C3%BC",
+    "users.confirm_email_change": "https://users.app.test/auth/confirm-email?guard=users#token=a%2Bb%2Fc%3Dd%20%C3%BC",
+    "users.invitation": "https://users.app.test/auth/invitation?guard=users#token=a%2Bb%2Fc%3Dd%20%C3%BC",
+    "clients.magic_link": "https://app.test/auth/magic-link?guard=clients#token=a%2Bb%2Fc%3Dd%20%C3%BC",
+    "clients.verify_email": "https://app.test/auth/verify-email?guard=clients#token=a%2Bb%2Fc%3Dd%20%C3%BC",
+    "clients.reset_password": "https://app.test/auth/reset-password?guard=clients#token=a%2Bb%2Fc%3Dd%20%C3%BC",
+    "clients.confirm_email_change": "https://app.test/auth/confirm-email?guard=clients#token=a%2Bb%2Fc%3Dd%20%C3%BC",
+    "clients.invitation": "https://app.test/auth/invitation?guard=clients#token=a%2Bb%2Fc%3Dd%20%C3%BC",
+    "custom": "https://app.test/x/users?e=&t=tok&f=https://users.app.test"
+}

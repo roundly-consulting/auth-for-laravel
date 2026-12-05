@@ -1,0 +1,179 @@
+{
+    "parse": [
+        {
+            "header": "sk-SK,sk;q=0.9,en;q=0.8",
+            "tags": [
+                "sk-SK",
+                "sk",
+                "en"
+            ]
+        },
+        {
+            "header": "de;q=0.5, en-GB;q=0.9, *;q=0.1",
+            "tags": [
+                "en-GB",
+                "de",
+                "*"
+            ]
+        },
+        {
+            "header": "en;q=0, sk",
+            "tags": [
+                "sk"
+            ]
+        },
+        {
+            "header": "*",
+            "tags": [
+                "*"
+            ]
+        },
+        {
+            "header": "xx_YY, sk_sk",
+            "tags": [
+                "xx_YY",
+                "sk_sk"
+            ]
+        },
+        {
+            "header": "fr;q=abc, sk;q=0.4",
+            "tags": [
+                "fr",
+                "sk"
+            ]
+        },
+        {
+            "header": "en-US;q=1.0;foo=bar, 12;q=1",
+            "tags": [
+                "en-US"
+            ]
+        },
+        {
+            "header": "",
+            "tags": []
+        },
+        {
+            "header": "en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,en,sk",
+            "tags": [
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en",
+                "en"
+            ]
+        }
+    ],
+    "match": [
+        {
+            "tag": "sk",
+            "supported": [
+                "en",
+                "sk"
+            ],
+            "match": "sk"
+        },
+        {
+            "tag": "SK",
+            "supported": [
+                "en",
+                "sk"
+            ],
+            "match": "sk"
+        },
+        {
+            "tag": "sk-SK",
+            "supported": [
+                "en",
+                "sk"
+            ],
+            "match": "sk"
+        },
+        {
+            "tag": "sk_SK",
+            "supported": [
+                "en",
+                "sk"
+            ],
+            "match": "sk"
+        },
+        {
+            "tag": "en-GB",
+            "supported": [
+                "en",
+                "sk"
+            ],
+            "match": "en"
+        },
+        {
+            "tag": "de",
+            "supported": [
+                "en",
+                "sk"
+            ],
+            "match": null
+        },
+        {
+            "tag": "e",
+            "supported": [
+                "en",
+                "sk"
+            ],
+            "match": null
+        },
+        {
+            "tag": "en-",
+            "supported": [
+                "en",
+                "sk"
+            ],
+            "match": null
+        },
+        {
+            "tag": "toolongtag-x",
+            "supported": [
+                "en",
+                "sk"
+            ],
+            "match": null
+        },
+        {
+            "tag": "*",
+            "supported": [
+                "en",
+                "sk"
+            ],
+            "match": null
+        },
+        {
+            "tag": "pt-br",
+            "supported": [
+                "pt_BR",
+                "pt"
+            ],
+            "match": "pt_BR"
+        },
+        {
+            "tag": "pt-PT",
+            "supported": [
+                "pt_BR",
+                "pt"
+            ],
+            "match": "pt"
+        }
+    ]
+}

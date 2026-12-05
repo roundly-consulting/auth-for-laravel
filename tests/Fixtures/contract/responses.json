@@ -1,0 +1,127 @@
+{
+    "tokens": {
+        "status": 200,
+        "headers": {
+            "Cache-Control": "no-cache, private"
+        },
+        "body": "{\"status\":\"authenticated\",\"token_type\":\"Bearer\",\"access_token\":\"access.jwt.token\",\"expires_in\":900,\"expires_at\":\"2026-12-05T10:15:00Z\",\"refresh_token\":\"refresh-plain\",\"refresh_expires_at\":\"2027-01-04T10:00:00Z\",\"session_id\":\"0193a4b2-7c1d-7e3f-9a8b-1c2d3e4f5a6b\"}"
+    },
+    "tokens_expired": {
+        "status": "authenticated",
+        "token_type": "Bearer",
+        "access_token": "a",
+        "expires_in": 0,
+        "expires_at": "2026-12-05T09:59:59Z",
+        "refresh_token": "r",
+        "refresh_expires_at": "2026-12-05T10:00:00Z",
+        "session_id": "s"
+    },
+    "challenge": {
+        "status": 200,
+        "headers": {
+            "Cache-Control": "no-cache, private"
+        },
+        "body": "{\"status\":\"challenge\",\"challenge_token\":\"challenge-token\",\"expires_at\":\"2026-12-05T10:05:00Z\",\"attempts_left\":5,\"method\":\"password\",\"completed\":[\"second_factor\"],\"remaining\":[{\"step\":\"passkey\",\"methods\":[\"passkey\"]},{\"step\":\"enrol_two_factor\",\"methods\":[\"totp_enrolment\"]}]}"
+    },
+    "status_sent": {
+        "status": 202,
+        "headers": {
+            "Cache-Control": "no-cache, private"
+        },
+        "body": "{\"status\":\"sent\"}"
+    },
+    "status_ok": {
+        "status": 200,
+        "headers": {
+            "Cache-Control": "no-cache, private"
+        },
+        "body": "{\"status\":\"ok\"}"
+    },
+    "with_tokens": {
+        "status": 200,
+        "headers": {
+            "Cache-Control": "no-cache, private"
+        },
+        "body": "{\"status\":\"ok\",\"tokens\":{\"status\":\"authenticated\",\"token_type\":\"Bearer\",\"access_token\":\"access.jwt.token\",\"expires_in\":900,\"expires_at\":\"2026-12-05T10:15:00Z\",\"refresh_token\":\"refresh-plain\",\"refresh_expires_at\":\"2027-01-04T10:00:00Z\",\"session_id\":\"0193a4b2-7c1d-7e3f-9a8b-1c2d3e4f5a6b\"}}"
+    },
+    "with_tokens_null": {
+        "status": 200,
+        "headers": {
+            "Cache-Control": "no-cache, private"
+        },
+        "body": "{\"status\":\"ok\",\"tokens\":null}"
+    },
+    "session": {
+        "id": "0193a4b2-7c1d-7e3f-9a8b-1c2d3e4f5a6b",
+        "device_name": "Ada’s phone",
+        "ip_address": "203.0.113.7",
+        "user_agent": "Mozilla/5.0",
+        "browser": "Firefox",
+        "os": "Android",
+        "device_type": "mobile",
+        "country": "Slovakia",
+        "city": null,
+        "auth_methods": [
+            "pwd",
+            "otp",
+            "mfa"
+        ],
+        "started_at": "2026-12-04T10:00:00Z",
+        "last_used_at": "2026-12-05T10:00:00Z",
+        "expires_at": "2027-01-03T10:00:00Z",
+        "current": true
+    },
+    "two_factor_setup": {
+        "secret": "JBSWY3DPEHPK3PXP",
+        "provisioning_uri": "otpauth://totp/App:ada%40example.com?secret=JBSWY3DPEHPK3PXP&issuer=App",
+        "qr_svg": null,
+        "recovery_codes": [
+            "AAAAA-BBBBB"
+        ],
+        "issuer": "App"
+    },
+    "two_factor_status": {
+        "enabled": true,
+        "pending": false,
+        "recovery_codes_remaining": 8,
+        "mode": "optional"
+    },
+    "recovery_codes": {
+        "status": 200,
+        "headers": {
+            "Cache-Control": "no-cache, private"
+        },
+        "body": "{\"recovery_codes\":[\"AAAAA-BBBBB\"],\"tokens\":{\"status\":\"authenticated\",\"token_type\":\"Bearer\",\"access_token\":\"access.jwt.token\",\"expires_in\":900,\"expires_at\":\"2026-12-05T10:15:00Z\",\"refresh_token\":\"refresh-plain\",\"refresh_expires_at\":\"2027-01-04T10:00:00Z\",\"session_id\":\"0193a4b2-7c1d-7e3f-9a8b-1c2d3e4f5a6b\"}}"
+    },
+    "recovery_codes_no_tokens": {
+        "status": 200,
+        "headers": {
+            "Cache-Control": "no-cache, private"
+        },
+        "body": "{\"recovery_codes\":[\"AAAAA-BBBBB\"],\"tokens\":null}"
+    },
+    "challenge_resource": {
+        "status": "challenge",
+        "challenge_token": "challenge-token",
+        "expires_at": "2026-12-05T10:05:00Z",
+        "attempts_left": 5,
+        "method": "password",
+        "completed": [
+            "second_factor"
+        ],
+        "remaining": [
+            {
+                "step": "passkey",
+                "methods": [
+                    "passkey"
+                ]
+            },
+            {
+                "step": "enrol_two_factor",
+                "methods": [
+                    "totp_enrolment"
+                ]
+            }
+        ]
+    }
+}

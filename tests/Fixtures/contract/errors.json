@@ -1,0 +1,790 @@
+{
+    "en": {
+        "account_disabled": {
+            "code": "account_disabled",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This account has been disabled.\",\"code\":\"account_disabled\"}"
+        },
+        "account_locked": {
+            "code": "account_locked",
+            "reported": false,
+            "status": 423,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache",
+                "Retry-After": "120"
+            },
+            "body": "{\"message\":\"This account is temporarily locked.\",\"code\":\"account_locked\",\"retry_after\":120}"
+        },
+        "misconfigured": {
+            "code": "misconfigured",
+            "reported": true,
+            "status": 500,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Authentication is not available right now.\",\"code\":\"misconfigured\"}"
+        },
+        "password_check_unavailable": {
+            "code": "password_check_unavailable",
+            "reported": false,
+            "status": 503,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"The password could not be checked right now. Please try again.\",\"code\":\"password_check_unavailable\",\"errors\":{\"password\":[\"The password could not be checked right now. Please try again.\"]}}"
+        },
+        "factor_failed": {
+            "code": "factor_failed",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"The verification failed. Please try again.\",\"code\":\"factor_failed\",\"errors\":{\"code\":[\"The verification failed. Please try again.\"]},\"attempts_left\":3}"
+        },
+        "challenge_invalid": {
+            "code": "challenge_invalid",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This sign-in attempt has expired. Please sign in again.\",\"code\":\"challenge_invalid\",\"errors\":{\"challenge_token\":[\"This sign-in attempt has expired. Please sign in again.\"]}}"
+        },
+        "email_not_verified": {
+            "code": "email_not_verified",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Please verify your email address first.\",\"code\":\"email_not_verified\"}"
+        },
+        "enrolment_required": {
+            "code": "enrolment_required",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This account must set up an additional sign-in factor, which cannot be done here.\",\"code\":\"enrolment_required\"}"
+        },
+        "factor_not_allowed": {
+            "code": "factor_not_allowed",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This verification method cannot be used here.\",\"code\":\"factor_not_allowed\",\"errors\":{\"method\":[\"This verification method cannot be used here.\"]}}"
+        },
+        "guard_not_configured": {
+            "code": "misconfigured",
+            "reported": true,
+            "status": 500,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Authentication is not available right now.\",\"code\":\"misconfigured\"}"
+        },
+        "invalid_code": {
+            "code": "invalid_code",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This code is invalid or has expired.\",\"code\":\"invalid_code\",\"errors\":{\"code\":[\"This code is invalid or has expired.\"]}}"
+        },
+        "invalid_code_attempts": {
+            "code": "invalid_code",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This code is invalid or has expired.\",\"code\":\"invalid_code\",\"errors\":{\"code\":[\"This code is invalid or has expired.\"]},\"attempts_left\":2}"
+        },
+        "invalid_credentials": {
+            "code": "invalid_credentials",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"These credentials do not match our records.\",\"code\":\"invalid_credentials\",\"errors\":{\"identifier\":[\"These credentials do not match our records.\"]}}"
+        },
+        "invalid_invitation": {
+            "code": "invalid_invitation",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This invitation is invalid or has expired.\",\"code\":\"invalid_invitation\",\"errors\":{\"token\":[\"This invitation is invalid or has expired.\"]}}"
+        },
+        "invalid_token": {
+            "code": "invalid_token",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This link is invalid or has expired.\",\"code\":\"invalid_token\",\"errors\":{\"token\":[\"This link is invalid or has expired.\"]}}"
+        },
+        "refresh_invalid": {
+            "code": "refresh_invalid",
+            "reported": false,
+            "status": 401,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Your session has expired. Please sign in again.\",\"code\":\"refresh_invalid\"}"
+        },
+        "invitation_address_taken": {
+            "code": "invalid_invitation",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This invitation is invalid or has expired.\",\"code\":\"invalid_invitation\"}"
+        },
+        "invitation_accepted": {
+            "code": "invitation_accepted",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This invitation has already been accepted. Please sign in.\",\"code\":\"invitation_accepted\",\"errors\":{\"token\":[\"This invitation has already been accepted. Please sign in.\"]}}"
+        },
+        "invitation_email_mismatch": {
+            "code": "invitation_email_mismatch",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This invitation was sent to another email address.\",\"code\":\"invitation_email_mismatch\",\"errors\":{\"email\":[\"This invitation was sent to another email address.\"]}}"
+        },
+        "invitation_expired": {
+            "code": "invitation_expired",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This invitation has expired. Ask for a new one.\",\"code\":\"invitation_expired\",\"errors\":{\"token\":[\"This invitation has expired. Ask for a new one.\"]}}"
+        },
+        "invitation_not_found": {
+            "code": "not_found",
+            "reported": false,
+            "status": 404,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Not found.\",\"code\":\"not_found\"}"
+        },
+        "invitation_required": {
+            "code": "invitation_required",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Registration requires an invitation.\",\"code\":\"invitation_required\"}"
+        },
+        "invitation_revoked": {
+            "code": "invitation_revoked",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This invitation has been withdrawn.\",\"code\":\"invitation_revoked\",\"errors\":{\"token\":[\"This invitation has been withdrawn.\"]}}"
+        },
+        "invitation_send_limit": {
+            "code": "invitation_send_limit",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This invitation was sent the maximum number of times. Revoke it and send a new one.\",\"code\":\"invitation_send_limit\"}"
+        },
+        "last_credential": {
+            "code": "last_credential",
+            "reported": false,
+            "status": 409,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This is your last way to sign in and cannot be removed.\",\"code\":\"last_credential\"}"
+        },
+        "login_denied": {
+            "code": "login_denied",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This sign-in was blocked for your security.\",\"code\":\"login_denied\"}"
+        },
+        "method_disabled": {
+            "code": "method_disabled",
+            "reported": false,
+            "status": 404,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Not found.\",\"code\":\"method_disabled\"}"
+        },
+        "passkey_not_found": {
+            "code": "not_found",
+            "reported": false,
+            "status": 404,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Not found.\",\"code\":\"not_found\"}"
+        },
+        "passkey_registration_failed": {
+            "code": "passkey_registration_failed",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"The passkey could not be registered.\",\"code\":\"passkey_registration_failed\",\"errors\":{\"credential\":[\"The passkey could not be registered.\"]}}"
+        },
+        "reauthentication_required": {
+            "code": "reauthentication_required",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Please confirm your identity to continue.\",\"code\":\"reauthentication_required\",\"methods\":[\"password\",\"totp\"]}"
+        },
+        "refresh_superseded": {
+            "code": "refresh_superseded",
+            "reported": false,
+            "status": 409,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"This session was just refreshed elsewhere; use the newest token.\",\"code\":\"refresh_superseded\"}"
+        },
+        "registration_closed": {
+            "code": "registration_closed",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Registration is closed.\",\"code\":\"registration_closed\"}"
+        },
+        "session_not_found": {
+            "code": "not_found",
+            "reported": false,
+            "status": 404,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Not found.\",\"code\":\"not_found\"}"
+        },
+        "too_many_attempts": {
+            "code": "too_many_attempts",
+            "reported": false,
+            "status": 429,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache",
+                "Retry-After": "42"
+            },
+            "body": "{\"message\":\"Too many attempts. Please try again later.\",\"code\":\"too_many_attempts\",\"retry_after\":42}"
+        },
+        "two_factor_already_enabled": {
+            "code": "two_factor_already_enabled",
+            "reported": false,
+            "status": 409,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Two-factor authentication is already enabled.\",\"code\":\"two_factor_already_enabled\"}"
+        },
+        "two_factor_not_enabled": {
+            "code": "two_factor_not_enabled",
+            "reported": false,
+            "status": 409,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Two-factor authentication is not enabled.\",\"code\":\"two_factor_not_enabled\"}"
+        },
+        "two_factor_required": {
+            "code": "two_factor_required",
+            "reported": false,
+            "status": 409,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Two-factor authentication is required and cannot be disabled.\",\"code\":\"two_factor_required\"}"
+        },
+        "misconfigured@debug": {
+            "code": "misconfigured",
+            "reported": true,
+            "status": 500,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"authentication.guards.users.model is missing.\",\"code\":\"misconfigured\"}"
+        },
+        "guard_not_configured@debug": {
+            "code": "misconfigured",
+            "reported": true,
+            "status": 500,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"The authentication guard [admins] is not configured in authentication.guards.\",\"code\":\"misconfigured\"}"
+        }
+    },
+    "sk": {
+        "account_disabled": {
+            "code": "account_disabled",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Tento \\u00fa\\u010det bol deaktivovan\\u00fd.\",\"code\":\"account_disabled\"}"
+        },
+        "account_locked": {
+            "code": "account_locked",
+            "reported": false,
+            "status": 423,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache",
+                "Retry-After": "120"
+            },
+            "body": "{\"message\":\"Tento \\u00fa\\u010det je do\\u010dasne zablokovan\\u00fd.\",\"code\":\"account_locked\",\"retry_after\":120}"
+        },
+        "misconfigured": {
+            "code": "misconfigured",
+            "reported": true,
+            "status": 500,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Prihlasovanie moment\\u00e1lne nie je k dispoz\\u00edcii.\",\"code\":\"misconfigured\"}"
+        },
+        "password_check_unavailable": {
+            "code": "password_check_unavailable",
+            "reported": false,
+            "status": 503,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Heslo sa moment\\u00e1lne nepodarilo skontrolova\\u0165. Sk\\u00faste to znova.\",\"code\":\"password_check_unavailable\",\"errors\":{\"password\":[\"Heslo sa moment\\u00e1lne nepodarilo skontrolova\\u0165. Sk\\u00faste to znova.\"]}}"
+        },
+        "factor_failed": {
+            "code": "factor_failed",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Overenie zlyhalo. Sk\\u00faste to znova.\",\"code\":\"factor_failed\",\"errors\":{\"code\":[\"Overenie zlyhalo. Sk\\u00faste to znova.\"]},\"attempts_left\":3}"
+        },
+        "challenge_invalid": {
+            "code": "challenge_invalid",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Platnos\\u0165 tohto pokusu o prihl\\u00e1senie vypr\\u0161ala. Prihl\\u00e1ste sa znova.\",\"code\":\"challenge_invalid\",\"errors\":{\"challenge_token\":[\"Platnos\\u0165 tohto pokusu o prihl\\u00e1senie vypr\\u0161ala. Prihl\\u00e1ste sa znova.\"]}}"
+        },
+        "email_not_verified": {
+            "code": "email_not_verified",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Najsk\\u00f4r overte svoju e-mailov\\u00fa adresu.\",\"code\":\"email_not_verified\"}"
+        },
+        "enrolment_required": {
+            "code": "enrolment_required",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Pre tento \\u00fa\\u010det je potrebn\\u00e9 nastavi\\u0165 \\u010fal\\u0161\\u00ed sp\\u00f4sob overenia pri prihl\\u00e1sen\\u00ed, \\u010do tu nie je mo\\u017en\\u00e9.\",\"code\":\"enrolment_required\"}"
+        },
+        "factor_not_allowed": {
+            "code": "factor_not_allowed",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Tento sp\\u00f4sob overenia tu nie je mo\\u017en\\u00e9 pou\\u017ei\\u0165.\",\"code\":\"factor_not_allowed\",\"errors\":{\"method\":[\"Tento sp\\u00f4sob overenia tu nie je mo\\u017en\\u00e9 pou\\u017ei\\u0165.\"]}}"
+        },
+        "guard_not_configured": {
+            "code": "misconfigured",
+            "reported": true,
+            "status": 500,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Prihlasovanie moment\\u00e1lne nie je k dispoz\\u00edcii.\",\"code\":\"misconfigured\"}"
+        },
+        "invalid_code": {
+            "code": "invalid_code",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Tento k\\u00f3d je neplatn\\u00fd alebo jeho platnos\\u0165 vypr\\u0161ala.\",\"code\":\"invalid_code\",\"errors\":{\"code\":[\"Tento k\\u00f3d je neplatn\\u00fd alebo jeho platnos\\u0165 vypr\\u0161ala.\"]}}"
+        },
+        "invalid_code_attempts": {
+            "code": "invalid_code",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Tento k\\u00f3d je neplatn\\u00fd alebo jeho platnos\\u0165 vypr\\u0161ala.\",\"code\":\"invalid_code\",\"errors\":{\"code\":[\"Tento k\\u00f3d je neplatn\\u00fd alebo jeho platnos\\u0165 vypr\\u0161ala.\"]},\"attempts_left\":2}"
+        },
+        "invalid_credentials": {
+            "code": "invalid_credentials",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Tieto prihlasovacie \\u00fadaje sa nezhoduj\\u00fa s na\\u0161imi z\\u00e1znamami.\",\"code\":\"invalid_credentials\",\"errors\":{\"identifier\":[\"Tieto prihlasovacie \\u00fadaje sa nezhoduj\\u00fa s na\\u0161imi z\\u00e1znamami.\"]}}"
+        },
+        "invalid_invitation": {
+            "code": "invalid_invitation",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"T\\u00e1to pozv\\u00e1nka je neplatn\\u00e1 alebo jej platnos\\u0165 vypr\\u0161ala.\",\"code\":\"invalid_invitation\",\"errors\":{\"token\":[\"T\\u00e1to pozv\\u00e1nka je neplatn\\u00e1 alebo jej platnos\\u0165 vypr\\u0161ala.\"]}}"
+        },
+        "invalid_token": {
+            "code": "invalid_token",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Tento odkaz je neplatn\\u00fd alebo jeho platnos\\u0165 vypr\\u0161ala.\",\"code\":\"invalid_token\",\"errors\":{\"token\":[\"Tento odkaz je neplatn\\u00fd alebo jeho platnos\\u0165 vypr\\u0161ala.\"]}}"
+        },
+        "refresh_invalid": {
+            "code": "refresh_invalid",
+            "reported": false,
+            "status": 401,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Platnos\\u0165 va\\u0161ej rel\\u00e1cie vypr\\u0161ala. Prihl\\u00e1ste sa znova.\",\"code\":\"refresh_invalid\"}"
+        },
+        "invitation_address_taken": {
+            "code": "invalid_invitation",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"T\\u00e1to pozv\\u00e1nka je neplatn\\u00e1 alebo jej platnos\\u0165 vypr\\u0161ala.\",\"code\":\"invalid_invitation\"}"
+        },
+        "invitation_accepted": {
+            "code": "invitation_accepted",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"T\\u00e1to pozv\\u00e1nka u\\u017e bola prijat\\u00e1. Prihl\\u00e1ste sa.\",\"code\":\"invitation_accepted\",\"errors\":{\"token\":[\"T\\u00e1to pozv\\u00e1nka u\\u017e bola prijat\\u00e1. Prihl\\u00e1ste sa.\"]}}"
+        },
+        "invitation_email_mismatch": {
+            "code": "invitation_email_mismatch",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"T\\u00e1to pozv\\u00e1nka bola odoslan\\u00e1 na in\\u00fa e-mailov\\u00fa adresu.\",\"code\":\"invitation_email_mismatch\",\"errors\":{\"email\":[\"T\\u00e1to pozv\\u00e1nka bola odoslan\\u00e1 na in\\u00fa e-mailov\\u00fa adresu.\"]}}"
+        },
+        "invitation_expired": {
+            "code": "invitation_expired",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Platnos\\u0165 tejto pozv\\u00e1nky vypr\\u0161ala. Po\\u017eiadajte o nov\\u00fa.\",\"code\":\"invitation_expired\",\"errors\":{\"token\":[\"Platnos\\u0165 tejto pozv\\u00e1nky vypr\\u0161ala. Po\\u017eiadajte o nov\\u00fa.\"]}}"
+        },
+        "invitation_not_found": {
+            "code": "not_found",
+            "reported": false,
+            "status": 404,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Nen\\u00e1jden\\u00e9.\",\"code\":\"not_found\"}"
+        },
+        "invitation_required": {
+            "code": "invitation_required",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Na registr\\u00e1ciu je potrebn\\u00e1 pozv\\u00e1nka.\",\"code\":\"invitation_required\"}"
+        },
+        "invitation_revoked": {
+            "code": "invitation_revoked",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"T\\u00e1to pozv\\u00e1nka bola zru\\u0161en\\u00e1.\",\"code\":\"invitation_revoked\",\"errors\":{\"token\":[\"T\\u00e1to pozv\\u00e1nka bola zru\\u0161en\\u00e1.\"]}}"
+        },
+        "invitation_send_limit": {
+            "code": "invitation_send_limit",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"T\\u00e1to pozv\\u00e1nka u\\u017e bola odoslan\\u00e1 maxim\\u00e1lny po\\u010det kr\\u00e1t. Zru\\u0161te ju a po\\u0161lite nov\\u00fa.\",\"code\":\"invitation_send_limit\"}"
+        },
+        "last_credential": {
+            "code": "last_credential",
+            "reported": false,
+            "status": 409,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Toto je v\\u00e1\\u0161 posledn\\u00fd sp\\u00f4sob prihl\\u00e1senia a nie je mo\\u017en\\u00e9 ho odstr\\u00e1ni\\u0165.\",\"code\":\"last_credential\"}"
+        },
+        "login_denied": {
+            "code": "login_denied",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Toto prihl\\u00e1senie bolo v z\\u00e1ujme va\\u0161ej bezpe\\u010dnosti zablokovan\\u00e9.\",\"code\":\"login_denied\"}"
+        },
+        "method_disabled": {
+            "code": "method_disabled",
+            "reported": false,
+            "status": 404,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Nen\\u00e1jden\\u00e9.\",\"code\":\"method_disabled\"}"
+        },
+        "passkey_not_found": {
+            "code": "not_found",
+            "reported": false,
+            "status": 404,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Nen\\u00e1jden\\u00e9.\",\"code\":\"not_found\"}"
+        },
+        "passkey_registration_failed": {
+            "code": "passkey_registration_failed",
+            "reported": false,
+            "status": 422,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Pr\\u00edstupov\\u00fd k\\u013e\\u00fa\\u010d sa nepodarilo zaregistrova\\u0165.\",\"code\":\"passkey_registration_failed\",\"errors\":{\"credential\":[\"Pr\\u00edstupov\\u00fd k\\u013e\\u00fa\\u010d sa nepodarilo zaregistrova\\u0165.\"]}}"
+        },
+        "reauthentication_required": {
+            "code": "reauthentication_required",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Ak chcete pokra\\u010dova\\u0165, potvr\\u010fte svoju toto\\u017enos\\u0165.\",\"code\":\"reauthentication_required\",\"methods\":[\"password\",\"totp\"]}"
+        },
+        "refresh_superseded": {
+            "code": "refresh_superseded",
+            "reported": false,
+            "status": 409,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"T\\u00e1to rel\\u00e1cia bola pr\\u00e1ve obnoven\\u00e1 inde; pou\\u017eite najnov\\u0161\\u00ed token.\",\"code\":\"refresh_superseded\"}"
+        },
+        "registration_closed": {
+            "code": "registration_closed",
+            "reported": false,
+            "status": 403,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Registr\\u00e1cia je uzavret\\u00e1.\",\"code\":\"registration_closed\"}"
+        },
+        "session_not_found": {
+            "code": "not_found",
+            "reported": false,
+            "status": 404,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Nen\\u00e1jden\\u00e9.\",\"code\":\"not_found\"}"
+        },
+        "too_many_attempts": {
+            "code": "too_many_attempts",
+            "reported": false,
+            "status": 429,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache",
+                "Retry-After": "42"
+            },
+            "body": "{\"message\":\"Pr\\u00edli\\u0161 ve\\u013ea pokusov. Sk\\u00faste to znova nesk\\u00f4r.\",\"code\":\"too_many_attempts\",\"retry_after\":42}"
+        },
+        "two_factor_already_enabled": {
+            "code": "two_factor_already_enabled",
+            "reported": false,
+            "status": 409,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Dvojfaktorov\\u00e9 overenie je u\\u017e zapnut\\u00e9.\",\"code\":\"two_factor_already_enabled\"}"
+        },
+        "two_factor_not_enabled": {
+            "code": "two_factor_not_enabled",
+            "reported": false,
+            "status": 409,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Dvojfaktorov\\u00e9 overenie nie je zapnut\\u00e9.\",\"code\":\"two_factor_not_enabled\"}"
+        },
+        "two_factor_required": {
+            "code": "two_factor_required",
+            "reported": false,
+            "status": 409,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"Dvojfaktorov\\u00e9 overenie je povinn\\u00e9 a nie je mo\\u017en\\u00e9 ho vypn\\u00fa\\u0165.\",\"code\":\"two_factor_required\"}"
+        },
+        "misconfigured@debug": {
+            "code": "misconfigured",
+            "reported": true,
+            "status": 500,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"authentication.guards.users.model is missing.\",\"code\":\"misconfigured\"}"
+        },
+        "guard_not_configured@debug": {
+            "code": "misconfigured",
+            "reported": true,
+            "status": 500,
+            "headers": {
+                "Cache-Control": "no-store, private",
+                "Pragma": "no-cache"
+            },
+            "body": "{\"message\":\"The authentication guard [admins] is not configured in authentication.guards.\",\"code\":\"misconfigured\"}"
+        }
+    }
+}
