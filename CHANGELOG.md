@@ -6,15 +6,15 @@ All notable changes to `auth-for-laravel` are documented in this file. The forma
 
 ## Unreleased
 
+## 2.4.1 - 2026-12-16
+
 ### Fixed
 
 - A login challenge with a stored step this version doesn't know (another twin's or a newer release's)
   is refused with `challenge_invalid` instead of skipping the step, which let the last known step
   finish the login without it. `LoginChallenge::remaining()` throws `ChallengeInvalid` for it.
-
 - Invitation and passkey route ids are read only in their canonical spelling: `05`, `+5` and ` 5` are a
   404 instead of naming invitation or passkey 5.
-
 - A password login counts against the found account's own `login_account` bucket too, so every identifier
   that finds the account (another identifier column, an accent variant an accent-insensitive collation
   matches) shares one limit.
