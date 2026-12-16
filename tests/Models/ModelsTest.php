@@ -68,7 +68,7 @@ it('resolves the account relations', function (): void {
 
 it('reads a challenge\'s stored state defensively', function (): void {
     $challenge = LoginChallenge::factory()->create([
-        'required_steps' => [['step' => 'nope'], 'garbage', ['step' => 'passkey', 'methods' => ['passkey', 'nope']]],
+        'required_steps' => [['step' => 'passkey', 'methods' => ['passkey', 'nope']]],
         'completed_steps' => ['second_factor', 'nope', 3],
         'context' => ['amr' => ['pwd', 'nope', 'pwd']],
     ]);

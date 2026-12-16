@@ -223,3 +223,36 @@ it('refuses forced enrolment for an unverified email, or when enrolment is off',
 
     expect(fn () => challengeFor($verified))->toThrow(EnrolmentRequired::class);
 });
+
+/*
+ * Q16: a stored step this version doesn't know (another twin's or a newer release's) refuses the
+ * challenge. Dropping it would let the last known step finish the login without it.
+ */
+it('refuses a challenge with a stored step it does not know', function (): void {
+    $secret = enableTotp($this->user);
+    $pending = challengeFor($this->user);
+    $challenge = LoginChallenge::query()->sole();
+    $challenge->forceFill(['required_steps' => [...$challenge->required_steps, ['step' => 'hardware_key', 'methods' => ['totp']]]])->save();
+
+    $this->postJson('/users/auth/challenge/two-factor', ['challenge_token' => $pending->token, 'code' => totpCode($secret)], ['User-Agent' => 'PestBrowser/1.0'])
+        ->assertUnprocessable()
+        ->assertJsonPath('code', 'challenge_invalid');
+
+    expect(fn () => passStep($pending))->toThrow(ChallengeInvalid::class)
+        ->and(LoginChallenge::query()->sole())
+        ->completed_at->toBeNull()
+        ->version->toBe(0);
+});
+
+it('refuses a challenge whose stored step is not a step at all', function (mixed $stored): void {
+    challengeFor($this->user);
+    $challenge = LoginChallenge::query()->sole();
+    $challenge->forceFill(['required_steps' => [$stored, ...$challenge->required_steps]])->save();
+
+    expect(fn () => $challenge->remaining())->toThrow(ChallengeInvalid::class)
+        ->and(fn () => $challenge->nextRequirement([ChallengeStep::SecondFactor], FactorMethod::Totp))->toThrow(ChallengeInvalid::class);
+})->with([
+    'unknown step' => [['step' => 'hardware_key', 'methods' => ['totp']]],
+    'no step' => [['methods' => ['totp']]],
+    'not an object' => ['second_factor'],
+]);

@@ -18,6 +18,7 @@ use RoundlyConsulting\Auth\Enums\AuthMethodReference;
 use RoundlyConsulting\Auth\Enums\ChallengeStep;
 use RoundlyConsulting\Auth\Enums\FactorMethod;
 use RoundlyConsulting\Auth\Enums\LoginMethod;
+use RoundlyConsulting\Auth\Exceptions\ChallengeInvalid;
 use RoundlyConsulting\Auth\Exceptions\FactorNotAllowed;
 use RoundlyConsulting\Auth\Support\Tables;
 
@@ -105,18 +106,19 @@ class LoginChallenge extends Model
     }
 
     /**
+     * The steps still to pass. A stored step this version can't read (another twin's or a newer
+     * release's) refuses the challenge: skipping it would finish the login without that step.
+     *
      * @return list<ChallengeRequirement>
+     *
+     * @throws ChallengeInvalid
      */
     public function remaining(): array
     {
         $requirements = [];
 
         foreach ($this->required_steps as $stored) {
-            $requirement = ChallengeRequirement::fromStorage($stored);
-
-            if ($requirement !== null) {
-                $requirements[] = $requirement;
-            }
+            $requirements[] = ChallengeRequirement::fromStorage($stored) ?? throw new ChallengeInvalid;
         }
 
         return $requirements;
@@ -154,6 +156,7 @@ class LoginChallenge extends Model
      *
      * @param  list<ChallengeStep>  $steps
      *
+     * @throws ChallengeInvalid a stored step this version can't read
      * @throws FactorNotAllowed
      */
     public function nextRequirement(array $steps, FactorMethod $method): ChallengeRequirement
